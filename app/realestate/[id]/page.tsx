@@ -4,12 +4,16 @@ import { useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { REAL_ESTATE_LISTINGS, formatNaira } from "@/lib/catalog";
+import { getGalleryImages } from "@/lib/mediaAndAddons";
 import VoiceAgentModal from "@/components/VoiceAgentModal";
 import CheckoutDrawer from "@/components/CheckoutDrawer";
 
 export default function RealEstateDetailPage() {
   const params = useParams();
   const prop = REAL_ESTATE_LISTINGS.find((p) => p.id === params.id) || REAL_ESTATE_LISTINGS[0];
+  const gallery = getGalleryImages("realestate", prop.image);
+
+  const [activeImg, setActiveImg] = useState(gallery[0]);
   const [checkoutOpen, setCheckoutOpen] = useState(false);
   const [agentOpen, setAgentOpen] = useState(false);
 
@@ -27,9 +31,25 @@ export default function RealEstateDetailPage() {
       </header>
 
       <main className="max-w-6xl mx-auto px-4 py-12 grid lg:grid-cols-12 gap-10">
-        <div className="lg:col-span-6 space-y-4">
-          <img src={prop.image} alt={prop.title} className="w-full h-96 object-cover rounded-sm border border-black/10" />
-          <div className="p-4 bg-white border border-black/10 rounded-sm flex justify-between text-xs">
+        <div className="lg:col-span-6 space-y-3">
+          <div className="aspect-[4/3] bg-[#EFECE4] rounded-sm overflow-hidden border border-black/10">
+            <img src={activeImg} alt={prop.title} className="w-full h-full object-cover" />
+          </div>
+          <div className="grid grid-cols-4 gap-2.5">
+            {gallery.map((img, idx) => (
+              <button
+                key={idx}
+                type="button"
+                onClick={() => setActiveImg(img)}
+                className={`aspect-[4/3] rounded-sm overflow-hidden border-2 transition ${
+                  activeImg === img ? "border-[#162B22]" : "border-black/10 opacity-75 hover:opacity-100"
+                }`}
+              >
+                <img src={img} alt={`${prop.title} view ${idx + 1}`} className="w-full h-full object-cover" />
+              </button>
+            ))}
+          </div>
+          <div className="p-4 bg-white border border-black/10 rounded-sm flex flex-wrap justify-between gap-2 text-xs">
             <span><strong>Land / Size:</strong> {prop.sqm} sqm</span>
             <span><strong>Bedrooms:</strong> {prop.beds} Ensuite</span>
             <span><strong>Title:</strong> {prop.titleDoc}</span>
