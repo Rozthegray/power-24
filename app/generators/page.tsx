@@ -9,48 +9,126 @@ import CheckoutDrawer, { CheckoutItem } from "@/components/CheckoutDrawer";
 
 const GEN_SLIDES: HeroSlideItem[] = [
   {
-    id: "gen-overview",
-    tag: "NAIJAPOWER INDUSTRIAL • WHITE & RED EDITION",
-    headline: "Industrial power.",
-    highlight: "Zero downtime.",
+    id: "overview",
+    layout: "overview",
+    tag: "NAIJAPOWER INDUSTRIAL ECOSYSTEM",
+    headline: "Industrial Power.",
+    highlight: "Zero Downtime.",
     subtitle:
-      "Soundproof Perkins, CAT, FG Wilson, and Firman generators—42-point load tested for Nigerian factories, estates, hospitals, and offices.",
-    telemetry: "10kVA to 1000kVA • 100% Pure Copper • Lagos & Abuja Stock",
+      "Soundproof Perkins, CAT, FG Wilson, and Firman generators with pure copper alternators built for Nigerian factories, estates, and offices.",
+    telemetry: "10kVA–1000kVA • 42-Point Load Tested • Lagos & Abuja Stock",
+    glow: "radial-gradient(circle at 72% 45%, rgba(220, 38, 38, 0.13) 0%, rgba(239, 68, 68, 0.04) 40%, rgba(255, 255, 255, 0) 70%)",
     image:
-      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1400&q=80",
-    specs: [
-      { label: "Testing", value: "42-Point Load" },
-      { label: "Alternator", value: "100% Copper" },
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80",
+    imgTransform: "scale(1) translateY(0px)",
+    refs: [
+      {
+        code: "REF-01",
+        label: "Perkins & CAT",
+        title: "Heavy-Duty Diesel & Gas Engines",
+        desc: "Tested under load for continuous prime and standby output across high-demand commercial sites.",
+        metrics: [
+          { k: "Range", v: "6.9kVA–1000kVA" },
+          { k: "Checkout", v: "Paystack / WhatsApp" },
+        ],
+      },
+      {
+        code: "REF-02",
+        label: "Silent Canopy",
+        title: "Acoustic Weatherproof Enclosures",
+        desc: "Reduces operating noise and protects internal switchgear against rain and dust.",
+        metrics: [
+          { k: "Testing", v: "42-Point Load Bank" },
+          { k: "Dispatch", v: "Nationwide" },
+        ],
+      },
     ],
   },
   {
-    id: "gen-heavy",
-    tag: "HEAVY SOUNDPROOF CANOPY SERIES",
-    headline: "Silent canopy.",
-    highlight: "Heavy output.",
-    subtitle:
-      "Acoustic weatherproof enclosures engineered for low noise, steady voltage under heavy loads, and rapid nationwide dispatch.",
-    telemetry: "Prime & Standby Rated • ATS Changeover Ready",
+    id: "heavy",
+    layout: "capacity",
+    tag: "42-Point Load Tested",
+    statValue: "1000kVA",
+    headline: "Prime Output.",
+    highlight: "Continuous Industrial Load.",
+    subtitle: "100% Pure Copper Alternator • ATS Changeover Ready",
+    telemetry: "3-Phase Industrial • Voltage Stability • Rapid Dispatch",
+    glow: "radial-gradient(circle at 68% 45%, rgba(220, 38, 38, 0.12) 0%, rgba(29, 29, 31, 0.03) 42%, rgba(255, 255, 255, 0) 72%)",
     image:
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=80",
-    specs: [
-      { label: "Dispatch", value: "24–48h Major Cities" },
-      { label: "Checkout", value: "Paystack / WA" },
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    imgTransform: "scale(1.03) translateX(-6px)",
+    refs: [
+      {
+        code: "REF-03",
+        label: "Copper Coil",
+        title: "100% Pure Copper Winding",
+        desc: "Built for lower heat buildup, stable voltage under heavy motor starts, and long service life.",
+        metrics: [
+          { k: "Winding", v: "100% Copper" },
+          { k: "Options", v: "Brand New & Used" },
+        ],
+      },
     ],
   },
   {
-    id: "gen-ai",
-    tag: "24/7 AI INDUSTRIAL POWER ENGINEER",
-    headline: "Exact kVA sizing.",
-    highlight: "Instant invoice.",
-    subtitle:
-      "Tell our 24/7 AI Power Engineer your load and delivery state—get the right generator, add-ons, and proforma invoice flow.",
-    telemetry: "24/7 Voice Sizing • Yard Inspection & Delivery",
+    id: "specs",
+    layout: "callout",
+    tag: "Yard Inspection & Add-Ons",
+    headline: "Built for Load.",
+    highlight: "Ready to Deploy.",
+    subtitle: "ATS panels, cabling & commissioning",
+    telemetry: "Lagos Yard Stock • Proforma Invoice & AI Sizing",
+    glow: "radial-gradient(circle at 72% 52%, rgba(220, 38, 38, 0.15) 0%, rgba(239, 68, 68, 0.04) 40%, rgba(255, 255, 255, 0) 70%)",
     image:
-      "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1400&q=80",
-    specs: [
-      { label: "Inventory", value: `${GENERATOR_PRODUCTS.length} Real Units` },
-      { label: "Support", value: "24/7 Live AI" },
+      "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    imgTransform: "scale(1.02) translateY(-4px)",
+    gridSpecs: [
+      { label: "Capacities", value: "6.9–1000kVA" },
+      { label: "Load Check", value: "42-Point", accent: true },
+      { label: "Winding", value: "100% Copper" },
+      { label: "Add-Ons", value: "ATS & Cables" },
+    ],
+    refs: [
+      {
+        code: "REF-04",
+        label: "ATS & Add-Ons",
+        title: "Changeover & Site Commissioning",
+        desc: "Select automatic transfer switch panels, armoured cable kits, and maintenance add-ons on any unit.",
+        metrics: [
+          { k: "Transfer", v: "Auto Changeover" },
+          { k: "Support", v: "24/7 AI Engineer" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "fleet",
+    layout: "metrics",
+    tag: "Commercial & Facility Fleet",
+    headline: "Power",
+    highlight: "Every Shift.",
+    subtitle: "Estates, hospitals, factories & offices",
+    telemetry: "Live Catalog • Instant Quote Bag • 24/7 AI Sizing",
+    glow: "radial-gradient(circle at 65% 38%, rgba(220, 38, 38, 0.13) 0%, rgba(255, 255, 255, 0.4) 42%, rgba(255, 255, 255, 0) 72%)",
+    image:
+      "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80",
+    imgTransform: "scale(0.99) translateY(3px)",
+    gridSpecs: [
+      { label: "Units", value: `${GENERATOR_PRODUCTS.length} Ready` },
+      { label: "Cities", value: "NG Wide" },
+      { label: "AI Desk", value: "24/7 Live", accent: true },
+    ],
+    refs: [
+      {
+        code: "REF-05",
+        label: "AI kVA Sizing",
+        title: "Speak With Our 24/7 Power Agent",
+        desc: "Share your facility load and state to get a recommended generator and checkout link.",
+        metrics: [
+          { k: "Voice Agent", v: "24/7 Available" },
+          { k: "Payment", v: "Paystack / WA" },
+        ],
+      },
     ],
   },
 ];
@@ -94,49 +172,38 @@ export default function GeneratorsPage() {
   const cartCount = cart.reduce((s, i) => s + i.qty, 0);
 
   return (
-    <div className="min-h-screen bg-white text-neutral-950">
-      <div className="bg-red-600 text-white text-xs py-2 px-4 font-semibold">
-        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-          <span>
-            Lagos • Abuja • Port Harcourt • Kano — 42-Point Load Tested &amp; Ready
-          </span>
-          <button
-            onClick={() => setAgentOpen(true)}
-            className="underline underline-offset-4 font-bold"
-          >
-            Call 24/7 AI Power Engineer
-          </button>
-        </div>
-      </div>
-
-      <header className="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-4">
-          <Link href="/generators" className="flex items-center gap-2.5">
-            <span className="w-3 h-3 rounded-full bg-red-600 ring-2 ring-red-200" />
-            <span className="text-xl font-extrabold tracking-tight">
-              NAIJA<span className="text-red-600">POWER</span>.NG
+    <div className="min-h-screen bg-[#F5F5F7] text-[#1D1D1F]">
+      <header className="sticky top-0 inset-x-0 z-40 bg-white/80 backdrop-blur-xl border-b border-black/5">
+        <div className="max-w-7xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between gap-3">
+          <Link href="/generators" className="flex items-center gap-2.5 shrink-0">
+            <span className="w-2.5 h-2.5 rounded-full bg-red-600" />
+            <span className="font-semibold tracking-tight text-sm sm:text-base">
+              NAIJAPOWER
+            </span>
+            <span className="hidden sm:inline-block text-[11px] text-[#6E6E73] font-mono px-2 py-0.5 rounded-full border border-black/10 bg-black/[0.03]">
+              GENERATORS NG
             </span>
           </Link>
 
-          <div className="w-full lg:flex-1 lg:max-w-md flex items-center bg-red-50/50 border border-red-200 rounded-full px-4 py-2">
+          <div className="hidden md:flex items-center flex-1 max-w-sm bg-black/[0.04] rounded-full px-3.5 py-1.5">
             <input
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search 100kVA, 150kVA, Perkins, CAT, Firman..."
-              className="w-full bg-transparent text-sm focus:outline-none"
+              placeholder="Search 100kVA, 150kVA, Perkins, CAT..."
+              className="w-full bg-transparent text-xs focus:outline-none"
             />
           </div>
 
           <div className="flex items-center gap-2">
             <button
               onClick={() => setAgentOpen(true)}
-              className="px-4 py-2 rounded-full border border-red-600 text-red-700 hover:bg-red-50 text-xs font-bold transition"
+              className="text-xs font-medium px-3.5 py-1.5 rounded-full border border-red-600/40 bg-red-600/10 text-red-700 hover:bg-red-600/15 transition"
             >
               24/7 AI Agent
             </button>
             <button
               onClick={() => setCartOpen(true)}
-              className="px-4 py-2 rounded-full bg-red-600 hover:bg-red-700 text-white text-xs font-bold transition"
+              className="text-xs font-medium px-4 py-1.5 rounded-full bg-red-600 text-white hover:bg-red-700 transition"
             >
               Quote Bag ({cartCount})
             </button>
@@ -147,21 +214,21 @@ export default function GeneratorsPage() {
       <TursanHeroSlider
         slides={GEN_SLIDES}
         theme="generators"
-        primaryLabel="Shop Generator Storefront"
+        primaryLabel="Browse Generators"
         onPrimaryAction={() =>
           document.getElementById("catalog")?.scrollIntoView({ behavior: "smooth" })
         }
         onAgentAction={() => setAgentOpen(true)}
       />
 
-      <section id="catalog" className="max-w-7xl mx-auto px-4 py-14">
+      <section id="catalog" className="max-w-7xl mx-auto px-4 sm:px-8 py-14">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div>
-            <p className="text-xs font-mono font-bold uppercase tracking-widest text-red-600">
+            <p className="text-xs font-mono uppercase tracking-widest text-red-600 font-semibold">
               Industrial Storefront
             </p>
-            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-              Categories &amp; Generators ({filtered.length})
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight mt-0.5">
+              Shop by Capacity ({filtered.length})
             </h2>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -175,10 +242,10 @@ export default function GeneratorsPage() {
               <button
                 key={tab.key}
                 onClick={() => setFilter(tab.key)}
-                className={`px-4 py-2 rounded-full text-xs font-bold transition ${
+                className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition ${
                   filter === tab.key
-                    ? "bg-red-600 text-white"
-                    : "bg-red-50/70 text-neutral-700 hover:bg-red-100 border border-red-200/70"
+                    ? "bg-red-600 text-white font-semibold shadow-2xs"
+                    : "bg-white/80 text-[#6E6E73] hover:text-[#1D1D1F] border border-black/10"
                 }`}
               >
                 {tab.label}
@@ -191,39 +258,40 @@ export default function GeneratorsPage() {
           {filtered.map((g) => (
             <article
               key={g.id}
-              className="bg-white border border-neutral-200 hover:border-red-500 rounded-2xl p-5 flex flex-col justify-between transition shadow-2xs"
+              className="bg-white/85 backdrop-blur-md border border-black/10 hover:border-red-500 rounded-3xl p-5 flex flex-col justify-between transition shadow-2xs"
             >
               <div>
                 <Link
                   href={`/generators/${g.id}`}
-                  className="block relative h-48 bg-red-50/40 rounded-xl overflow-hidden mb-4"
+                  className="block relative h-48 bg-[#F5F5F7] rounded-2xl overflow-hidden mb-4"
                 >
                   <img
                     src={g.image}
                     alt={g.name}
-                    className="w-full h-full object-cover"
+                    style={{ mixBlendMode: "multiply" }}
+                    className="w-full h-full object-contain p-2"
                   />
                   <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-red-600 text-white font-mono text-[10px] font-bold">
                     {g.kva} • {g.condition}
                   </span>
                 </Link>
-                <span className="text-[11px] font-semibold text-red-700">
+                <span className="text-[11px] font-mono text-red-700">
                   {g.location}
                 </span>
                 <Link href={`/generators/${g.id}`}>
-                  <h3 className="font-bold text-base text-neutral-950 hover:text-red-600 mt-1">
+                  <h3 className="font-bold text-base text-[#1D1D1F] hover:text-red-600 mt-1">
                     {g.name}
                   </h3>
                 </Link>
-                <p className="text-xs text-neutral-500 mt-1.5 line-clamp-2">
+                <p className="text-xs text-[#6E6E73] mt-1.5 line-clamp-2">
                   {g.description}
                 </p>
                 <div className="mt-3 flex items-baseline gap-2">
-                  <span className="text-lg font-extrabold text-neutral-950">
+                  <span className="text-lg font-bold text-[#1D1D1F]">
                     {formatNaira(g.price)}
                   </span>
                   {g.oldPrice && (
-                    <span className="text-xs text-neutral-400 line-through">
+                    <span className="text-xs text-[#6E6E73] line-through">
                       {formatNaira(g.oldPrice)}
                     </span>
                   )}
@@ -232,7 +300,7 @@ export default function GeneratorsPage() {
               <div className="mt-4 grid grid-cols-2 gap-2">
                 <Link
                   href={`/generators/${g.id}`}
-                  className="py-2 text-center rounded-full border border-neutral-300 hover:border-neutral-950 text-xs font-semibold"
+                  className="py-2 text-center rounded-full border border-black/15 hover:bg-black/5 text-xs font-medium"
                 >
                   Specs &amp; Add-Ons
                 </Link>
