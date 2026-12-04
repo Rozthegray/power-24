@@ -1,0 +1,815 @@
+{
+  "solar_inverters": [
+    {
+      "id": "45927131",
+      "name": "Cworth 5.5kva Solar Hybrid Inverter, 48v",
+      "price": 570000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/165751758_MzAwLTQ1MC05Y2IyZGRlNmM2.jpg",
+      "description": "Cworth hybrid solar inverter 5.5kva, 48v, comes with inbuilt 100ah mppt charge controller, very...",
+      "url": "https://jiji.ng/ojo/power-equipments/cworth-5-5kva-solar-hybrid-inverter-48v-rNru2ISAAC04XsTQKtVmbVGe.html?page=1&pos=1&cur_pos=1&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48799239",
+      "name": "Yohako Solar Inverter",
+      "price": 290000,
+      "location": "Dutse-Jigawa",
+      "image": "https://pictures-nigeria.jijistatic.net/178524920_MzAwLTM5Ny01OWY2NDRlNDRh.jpg",
+      "description": "Yohako solar inverter 2.5kva 24v pure sine wave solar inverter available with 5years warranty",
+      "url": "https://jiji.ng/dutse-jigawa/power-equipments/yohako-solar-inverter-aEA1UGmDwIeQmpB5BJWDvqmR.html?page=1&pos=2&cur_pos=2&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48878575",
+      "name": "Felicity Solar Inverter",
+      "price": 550000,
+      "location": "Yola North",
+      "image": "https://pictures-nigeria.jijistatic.net/178824662_MzAwLTIyNS05MWVjYmRmZTk5.jpg",
+      "description": "High capacity Felicity solar inverter 6kva 48v ivem high voltage hybrid inverter available with...",
+      "url": "https://jiji.ng/yola-north/power-equipments/felicity-solar-inverter-3o6ZSUOlWLWPc7ux0cErAuCS.html?page=1&pos=3&cur_pos=3&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48833404",
+      "name": "Luminous 1.1kva Solar Inverter 12v Now Available.",
+      "price": 130000,
+      "location": "Warri",
+      "image": "https://pictures-nigeria.jijistatic.net/178624904_MzAwLTM5Ni02MWVhNDJjZjk4.jpg",
+      "description": "SAMMY BEST SOLAR ENERGY, \n We have solar panels, inverters and batteries of different sizes that can...",
+      "url": "https://jiji.ng/warri-south/power-equipments/luminous-1-1kva-solar-inverter-12v-now-available-sitG8juk4sDfI2rQeT06wLPm.html?page=1&pos=4&cur_pos=4&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48840383",
+      "name": "Quality Felicity Solar Inverter",
+      "price": 350000,
+      "location": "Maiduguri",
+      "image": "https://pictures-nigeria.jijistatic.net/178657176_MzAwLTIyNS01MmNkNDkzNzRj.jpg",
+      "description": "Original quality Felicity solar 3.5kva 24v original transformer inverter available with 5years...",
+      "url": "https://jiji.ng/maiduguri/power-equipments/quality-felicity-solar-inverter-5bwnuK0L2wtzr3GbnRQFEsNb.html?page=1&pos=5&cur_pos=5&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48770227",
+      "name": "1.6kva/12v Gravity Solar Inverter Available Right Now.",
+      "price": 190000,
+      "location": "Sapele",
+      "image": "https://pictures-nigeria.jijistatic.net/178337935_MzAwLTY2Ny00NjU0NTVmYTBk.jpg",
+      "description": "SAMMY BEST SOLAR ENERGY, \n We have solar panels, inverters and batteries of different sizes that can...",
+      "url": "https://jiji.ng/sapele/power-equipments/1-6kva-12v-gravity-solar-inverter-available-right-now-negDNGx3V2QZoABPSFqbIj3F.html?page=1&pos=6&cur_pos=6&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "47140329",
+      "name": "10kva 48v Yohako Solar Inverters Are Available",
+      "price": 780000,
+      "location": "Lekki",
+      "image": "https://pictures-nigeria.jijistatic.net/171127474_MzAwLTIyNS02N2Q1ZDEyM2Fk.jpg",
+      "description": "We deal on and supplies all kinds of solar equipments such as solar panels, solar inverters, solar...",
+      "url": "https://jiji.ng/lekki/power-equipments/10kva-48v-yohako-solar-inverters-are-available-m7v6psNPFZlJMum3RLmMd5Sy.html?page=1&pos=7&cur_pos=7&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48724634",
+      "name": "1.6kva-12v Gravity Solar Inverter, Available in Stock Now.",
+      "price": 195000,
+      "location": "Benin City",
+      "image": "https://pictures-nigeria.jijistatic.net/178140234_MzAwLTUxOC02NjRmY2EyYTM0.jpg",
+      "description": "SAMMY BEST SOLAR ENERGY, \n We have solar panels, inverters and batteries of different sizes that can...",
+      "url": "https://jiji.ng/oredo/power-equipments/1-6kva-12v-gravity-solar-inverter-available-in-stock-now-m6YkiI14SZxmn5SgIpV847oW.html?page=1&pos=8&cur_pos=8&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48588678",
+      "name": "1.5kva-24v Ivps Sunfit Solar Inverter Available Now at Stock",
+      "price": 290000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/177526787_MzAwLTY2Ny0wNjkxYjE2OTkz.jpg",
+      "description": "SAMMY BEST SOLAR ENERGY, \n We have solar panels, inverters and batteries of different sizes that can...",
+      "url": "https://jiji.ng/ojo/power-equipments/1-5kva-24v-ivps-sunfit-solar-inverter-available-now-at-stock-de4uv6D9DXY8EbEEKUOXM0i0.html?page=1&pos=9&cur_pos=9&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "45432122",
+      "name": "7.5kva Yohako Solar Inverter Hybrid Is Available",
+      "price": 700000,
+      "location": "Albasu",
+      "image": "https://pictures-nigeria.jijistatic.net/163562123_MzAwLTQwMC0zNTdkNDczYzJl.jpg",
+      "description": "We sell all the best Solar",
+      "url": "https://jiji.ng/albasu/power-equipments/7-5kva-yohako-solar-inverter-hybrid-is-available-3VUFK9CBiaoZNHK4IZW2LaJ.html?page=1&pos=10&cur_pos=10&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48752846",
+      "name": "10kva-48v Felicity Upgrade System Solar Inverter Available.",
+      "price": 1200000,
+      "location": "Benin City",
+      "image": "https://pictures-nigeria.jijistatic.net/178260514_MzAwLTY2Ny0wY2Q3NTZmMTA5.jpg",
+      "description": "SAMMY BEST SOLAR ENERGY, \n We have solar panels, inverters and batteries of different sizes that can...",
+      "url": "https://jiji.ng/oredo/power-equipments/10kva-48v-felicity-upgrade-system-solar-inverter-available-cJqUvtY276x2XIGl1sv5ocFT.html?page=1&pos=11&cur_pos=11&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "46866338",
+      "name": "1kva 12v Su-Kam Solar Inverter",
+      "price": 120000,
+      "location": "Ibeju",
+      "image": "https://pictures-nigeria.jijistatic.net/169919950_MzAwLTIyNS04ZTEzYjdjMzVh.jpg",
+      "description": "We deal on and supplies all kinds of solar equipments such as solar panels, solar inverters, solar...",
+      "url": "https://jiji.ng/ibeju/power-equipments/1kva-12v-su-kam-solar-inverter-8bm13KejikZCKgyzvlJ3GQqQ.html?page=1&pos=12&cur_pos=12&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48607483",
+      "name": "3.6/24v Yohako Hybrid Solar Inverter Pure Sine Wave Availabl",
+      "price": 460000,
+      "location": "Sokoto North",
+      "image": "https://pictures-nigeria.jijistatic.net/177630680_MzAwLTUzMC0zYjJhY2NhZjE2.jpg",
+      "description": "SAMMY BEST SOLAR ENERGY, \n We have solar panels, inverters and batteries of different sizes that can...",
+      "url": "https://jiji.ng/sokoto-north/power-equipments/3-6-24v-yohako-hybrid-solar-inverter-pure-sine-wave-availabl-TnmDhNpbSRox3C6mjj1vflh.html?page=1&pos=13&cur_pos=13&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "48753469",
+      "name": "6kva/48v Amplce Hybrid Solar Inverter in Stock Now.",
+      "price": 495000,
+      "location": "Auchi",
+      "image": "https://pictures-nigeria.jijistatic.net/178262470_MzAwLTM1MS0wNjA3MDI3NmJj.jpg",
+      "description": "SAMMY BEST SOLAR ENERGY, \n We have solar panels, inverters and batteries of different sizes that can...",
+      "url": "https://jiji.ng/auchi/power-equipments/6kva-48v-amplce-hybrid-solar-inverter-in-stock-now-w5OlaLToMzshmozJQhLdwlqt.html?page=1&pos=14&cur_pos=14&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    },
+    {
+      "id": "49631820",
+      "name": "1.5kva 24v Solar Inverter Felicity Pure Sine Wave",
+      "price": 205000,
+      "location": "Enugu",
+      "image": "https://pictures-nigeria.jijistatic.net/182168686_MzAwLTQwMC03NDJmMjgzODUyLTI.jpg",
+      "description": "1.5kva 24v solar inverter pure sine wave",
+      "url": "https://jiji.ng/enugu-north/power-equipments/1-5kva-24v-solar-inverter-felicity-pure-sine-wave-m8Bs3txsUbqiKLwfzZhh9GSR.html?page=1&pos=15&cur_pos=15&ads_per_page=20&ads_count=41166&lid=E-3Y9TJAXG7uB3uR"
+    }
+  ],
+  "solar_batteries": [
+    {
+      "id": "53947737",
+      "name": "Hicces Lithium Battery Solar Inverter Power Station",
+      "price": 350000,
+      "location": "Ajah",
+      "image": "https://pictures-nigeria.jijistatic.net/201186475_MzAwLTQwMC1hOTA3ZmRmOTA4.jpg",
+      "description": "Stay powered anytime, anywhere with the HiCCES ESS-5 IN 1 Portable Solar Power Station. Designed...",
+      "url": "https://jiji.ng/ajah/power-equipments/hicces-lithium-battery-solar-inverter-power-station-8VGOOsJMeW2l27ZcIFSFUwXl.html?page=1&pos=1&cur_pos=1&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "54555415",
+      "name": "300w Lithium Battery Solar Generator With Solar Panel",
+      "price": 175000,
+      "location": "Abule Egba",
+      "image": "https://pictures-nigeria.jijistatic.net/203872218_MzAwLTQwMC0wMGU1OWNiM2Ux.jpg",
+      "description": "300w solar generator with 50w solar panel \u2013 portable power solution\nstay powered anytime, anywhere...",
+      "url": "https://jiji.ng/lagos-abule-egba/power-equipments/300w-lithium-battery-solar-generator-with-solar-panel-dXJjZYf31w2oza6HqFv0xuRo.html?page=1&pos=2&cur_pos=2&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "55526768",
+      "name": "1Kwh Lithium Battery Solar Generator With 500w Output",
+      "price": 340500,
+      "location": "Benin City",
+      "image": "https://pictures-nigeria.jijistatic.net/208216528_MzAwLTQwMC0wMzczYThmNjNj.jpg",
+      "description": "HiCCES 500W Ess All-in-one Solar Generator With 1KWh Lithium Battery \nPower your home with the...",
+      "url": "https://jiji.ng/oredo/power-equipments/1kwh-lithium-battery-solar-generator-with-500w-output-wjtingjOYJ2H7VXAbh8A9all.html?page=1&pos=3&cur_pos=3&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "56163286",
+      "name": "Cworth Energy Solar Inverter & Lithium Battery Setup",
+      "price": null,
+      "location": "Victoria Island",
+      "image": "https://pictures-nigeria.jijistatic.net/211054256_MzAwLTQwMC1jNzIyMDU5NzEy.jpg",
+      "description": "Upgrade to uninterrupted power with a clean Cworth Energy hybrid inverter and wall-mounted lithium...",
+      "url": "https://jiji.ng/victoria-island/building-and-trades-services/cworth-energy-solar-inverter-lithium-battery-setup-kV3ROEtQTs58MRRSmcUgWWZW.html?page=1&pos=4&cur_pos=4&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "45933834",
+      "name": "Colasolar 2kw Lithium Battery Solar Generator 1000watts",
+      "price": 710000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/165786182_MzAwLTQ1NS02NjM4Y2YxNTg2.jpg",
+      "description": "2kwh colasolar lifepo4 battery solar generator, 1000watts, very strong and efficient, can power all...",
+      "url": "https://jiji.ng/ojo/power-equipments/colasolar-2kw-lithium-battery-solar-generator-1000watts-dXrGWinmtmbSJiSNQGQ71O8w.html?page=1&pos=5&cur_pos=5&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "56068703",
+      "name": "Complete MUST Hybrid Solar Inverter & Lithium Battery System",
+      "price": null,
+      "location": "Ipaja",
+      "image": "https://pictures-nigeria.jijistatic.net/210588058_MzAwLTQwMi03MjkwNWFhZDJj.jpg",
+      "description": "Say goodbye to high fuel costs, generator noise, and NEPA blackouts! Get a clean, neatly installed...",
+      "url": "https://jiji.ng/ayobo-ipaja/building-and-trades-services/complete-must-hybrid-solar-inverter-lithium-battery-system-4CKuGktMuUZE7v8F9s5BhNU.html?page=1&pos=6&cur_pos=6&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "56193718",
+      "name": "Solar Inverter Installation | Lithium Batteries",
+      "price": 5500000,
+      "location": "Ojodu",
+      "image": "https://pictures-nigeria.jijistatic.net/211143637_MzAwLTMwMC04N2MwNDAyNzMw.jpg",
+      "description": "Professional solar installation | ojpower solutions\nenjoy reliable electricity and reduce your...",
+      "url": "https://jiji.ng/ojodu/building-and-trades-services/solar-inverter-installation-lithium-batteries-ppvDBXe6mRJuO5ytbiBSj2KX.html?page=1&pos=7&cur_pos=7&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "56045830",
+      "name": "Original Cworth Energy Solar Inverter & Lithium Battery Complete Setup",
+      "price": null,
+      "location": "Ogba",
+      "image": "https://pictures-nigeria.jijistatic.net/210489029_MzAwLTM3OC1jOWZiYjQ1MzQw.jpg",
+      "description": "Say goodbye to fuel expenses and Band A bills! Enjoy 24/7 silent, uninterrupted power with this...",
+      "url": "https://jiji.ng/ogba/building-and-trades-services/original-cworth-energy-solar-inverter-lithium-battery-complete-setup-2siJniK2vmXNG3iH7SJtgcgP.html?page=1&pos=8&cur_pos=8&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "55854959",
+      "name": "4KVA Complete Solar Power System \u2013 Inverter, Lithium Battery & Solar P",
+      "price": 1950000,
+      "location": "Apapa",
+      "image": "https://pictures-nigeria.jijistatic.net/209646058_MzAwLTQwMC02MmE4NzI0ZmZi.jpg",
+      "description": "4KVA SMS solar inverter available for residential and small commercial solar...",
+      "url": "https://jiji.ng/apapa/power-equipments/4kva-complete-solar-power-system-inverter-lithium-battery-solar-p-3Vu47YfI3HB824wdjwhkz0ev.html?page=1&pos=9&cur_pos=9&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "54555495",
+      "name": "Original 300w Lithium Battery Solar Generator",
+      "price": 179900,
+      "location": "Ikorodu",
+      "image": "https://pictures-nigeria.jijistatic.net/203872587_MzAwLTQ1Ny0yMGU5ZGJlMzhj.jpg",
+      "description": "300w solar generator with 50w solar panel \u2013 portable power solution\nstay powered anytime, anywhere...",
+      "url": "https://jiji.ng/ikorodu/power-equipments/original-300w-lithium-battery-solar-generator-zC7AgikU8oYYH3jBjGpa0l5.html?page=1&pos=10&cur_pos=10&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "53105225",
+      "name": "16kwh Lvtopsun G3 Lithium Battery | Solar/Inverter Battery",
+      "price": 2100000,
+      "location": "Ikeja",
+      "image": "https://pictures-nigeria.jijistatic.net/211262771_MzAwLTQ3Ni0xMzM2Y2U5N2Y2.jpg",
+      "description": "Power your home or business with the 16kWh Lvtopsun G3 lithium battery, built for strong performance...",
+      "url": "https://jiji.ng/ikeja/power-equipments/16kwh-lvtopsun-g3-lithium-battery-solar-inverter-battery-wc1rqvEuuymT4emfAhFX3Q4W.html?page=1&pos=11&cur_pos=11&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "55487430",
+      "name": "Lithium Batteries Solar Inverter",
+      "price": 280000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/208043294_MzAwLTUzMy01MDUzMTk5ZTEx.jpg",
+      "description": "Sako Top grid lithium battery solar invert 3kva",
+      "url": "https://jiji.ng/ojo/power-equipments/lithium-batteries-solar-inverter-C7v94evNyMMYn7dMNkquQ4F.html?page=1&pos=12&cur_pos=12&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "49399738",
+      "name": "Jordy Ele 10kw 120a 48v Lithium Battery (Solar Battery)",
+      "price": 1750000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/181143589_MzAwLTI2NC00YTBhZjM5Yjgw.jpg",
+      "description": "This JORDY ELE 10 kWh lithium battery can power lights, fans, TV, fridge, and some ACs for 8\u201313...",
+      "url": "https://jiji.ng/ojo/power-equipments/jordy-ele-10kw-120a-48v-lithium-battery-solar-battery-Bqb3LHnCTxDLq8iKMghPyHLJ.html?page=1&pos=13&cur_pos=13&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "55408609",
+      "name": "TIGFOX 2.5kWh 24V Lithium Battery \u2013 Solar Energy Storage",
+      "price": 390000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/207683463_MzAwLTIyNS0xOWRkYjAzYWM4.jpg",
+      "description": "Major distributors of genuine solar products, including inverters, solar panels, batteries, CCTV...",
+      "url": "https://jiji.ng/ojo/power-equipments/tigfox-2-5kwh-24v-lithium-battery-solar-energy-storage-fCQfbSUIBXFyvVVLvMQVTHTm.html?page=1&pos=14&cur_pos=14&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    },
+    {
+      "id": "47261997",
+      "name": "8000w Industrial Lithium Battery Solar Street Light",
+      "price": 140000,
+      "location": "Ikeja",
+      "image": "https://pictures-nigeria.jijistatic.net/171664718_MzAwLTMwMC03ZmRmZWQ0M2Fl.jpg",
+      "description": "Contact emmybest and get the best solar and electrical quality materials you can trust, we deliver...",
+      "url": "https://jiji.ng/ikeja/power-equipments/8000w-industrial-lithium-battery-solar-street-light-uWhAe2P6xt2bNj205HrxQjOu.html?page=1&pos=15&cur_pos=15&ads_per_page=20&ads_count=19154&lid=pBtyQKlzOt-KDAvR"
+    }
+  ],
+  "solar_panels": [
+    {
+      "id": "55906126",
+      "name": "Jinko 720w Solar Panel \u2013 High Efficiency & Premium Quality!",
+      "price": 140000,
+      "location": "Lagos Island (Eko)",
+      "image": "https://pictures-nigeria.jijistatic.net/209872120_MzAwLTQwMC0xMzdhMmNjZjdm.jpg",
+      "description": "Panel? Get the original Jinko 720W Solar Panel, designed for maximum power generation and excellent...",
+      "url": "https://jiji.ng/lagos-island-west/power-equipments/jinko-720w-solar-panel-high-efficiency-premium-quality-coz4DvwURqO0iBdjdvuQUfbv.html?page=1&pos=1&cur_pos=1&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "51546240",
+      "name": "200w Africel Solar Panel Available",
+      "price": 42000,
+      "location": "Abakaliki",
+      "image": "https://pictures-nigeria.jijistatic.net/190815904_MzAwLTM3OS1jN2ZkOGUyMjBj.jpg",
+      "description": "200w Africel solar panels available in quantity",
+      "url": "https://jiji.ng/abakaliki/power-equipments/200w-africel-solar-panel-available-82AMBvd8telswEldefQqJaiV.html?page=1&pos=2&cur_pos=2&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "50211313",
+      "name": "700w Jinko Solar Panel, Bi-Facial, Half Cut.",
+      "price": 135000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/187638386_MzAwLTQ3NS1mMDUxMDI1Yzcz.jpg",
+      "description": "High efficiency performance, 700w jinko panel, for your comercial, company, home solar installation,...",
+      "url": "https://jiji.ng/ojo/power-equipments/700w-jinko-solar-panel-bi-facial-half-cut-kcCsyH7EJFQz37c46dXmQEKA.html?page=1&pos=3&cur_pos=3&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "47327706",
+      "name": "Winock Solar Panel - 320 Watts",
+      "price": 150000,
+      "location": "Garki 2",
+      "image": "https://pictures-nigeria.jijistatic.net/172012269_MzAwLTMwMC1iMmRlOGQ4MjM1LTE.jpg",
+      "description": "Winock 320W Solar Panel\nHarness the power of the sun with our 320W high-efficiency solar panel,...",
+      "url": "https://jiji.ng/garki-ii/power-equipments/winock-solar-panel-320-watts-zZcn2sD6nKjGRQI8ddT6xjjQ.html?page=1&pos=4&cur_pos=4&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "53100410",
+      "name": "620w Longi Solar Panel Brand New One High Voltage 144cells",
+      "price": 115000,
+      "location": "Bauchi LGA",
+      "image": "https://pictures-nigeria.jijistatic.net/197592744_MzAwLTUzMy0zMTk2ZjEwZTVh.jpg",
+      "description": "We sell all types of solar items available such as inverter lithium ion battery dry cells battery...",
+      "url": "https://jiji.ng/bauchi-bay/power-equipments/620w-longi-solar-panel-brand-new-one-high-voltage-144cells-tQIWpXxaYcHSbIG3dn05HJzP.html?page=1&pos=5&cur_pos=5&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "56347959",
+      "name": "650watt Mono Biafecial Solar Panel",
+      "price": 110000,
+      "location": "Eko Atlantic",
+      "image": "https://pictures-nigeria.jijistatic.net/211849288_MzAwLTY0OS0xODAyZDY4M2Nh.jpg",
+      "description": "Original solar module pannel",
+      "url": "https://jiji.ng/eko-atlantic/power-equipments/650watt-mono-biafecial-solar-panel-jMP94MIsXHlQWY1C0aUUOZwj.html?page=1&pos=6&cur_pos=6&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "52904431",
+      "name": "Longi Solar Energy 650watts Panel",
+      "price": 120000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/202632717_MzAwLTQwMC01MzFkOTFhY2Iz.jpg",
+      "description": "Thank you for contacting Tobitex Solar Enterprises, We Deal on all types of Solar equipments,such as...",
+      "url": "https://jiji.ng/ojo/power-equipments/longi-solar-energy-650watts-panel-38o1Nzr3WAko0c7zMSeiH80x.html?page=1&pos=7&cur_pos=7&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "53245472",
+      "name": "600watts Jinko Solar Panel Energy",
+      "price": 120000,
+      "location": "Victoria Island",
+      "image": "https://pictures-nigeria.jijistatic.net/198260459_MzAwLTQwMC1jOWYwZmQ1OTUx.jpg",
+      "description": "Thank you for contacting Tobitex Solar Enterprises, We Deal on all types of Solar equipments,such as...",
+      "url": "https://jiji.ng/victoria-island/power-equipments/600watts-jinko-solar-panel-energy-7quw5Llb1yknc6KRjO0SgXGE.html?page=1&pos=8&cur_pos=8&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "53244523",
+      "name": "690watts Original Jinko Solar Panel 132cells",
+      "price": 120000,
+      "location": "Lagos Island (Eko)",
+      "image": "https://pictures-nigeria.jijistatic.net/198257276_MzAwLTQwMC01MTA1ODI0OTIy.jpg",
+      "description": "Thank you for contacting Tobitex Solar Enterprises, We Deal on all types of Solar equipments,such as...",
+      "url": "https://jiji.ng/lagos-island-west/power-equipments/690watts-original-jinko-solar-panel-132cells-cEsxEbo9sU8zwwaPA3ZJwXhY.html?page=1&pos=9&cur_pos=9&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "49858522",
+      "name": "Jinko Solar Panels",
+      "price": 128000,
+      "location": "Makurdi",
+      "image": "https://pictures-nigeria.jijistatic.net/183172984_MzAwLTM5OS0xZjMwMDY4MjY5.jpg",
+      "description": "Original Jinko solar panel 625watt 144cells half cute high voltage mono panels available",
+      "url": "https://jiji.ng/makurdi/power-equipments/jinko-solar-panels-kW6pibzNaaa92x7OxLz6dzrn.html?page=1&pos=10&cur_pos=10&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "49613803",
+      "name": "Jinko Solar Panels 650w",
+      "price": 150000,
+      "location": "Ajah",
+      "image": "https://pictures-nigeria.jijistatic.net/182086269_MzAwLTQwMC0xNTAwMjI2ODE2.jpg",
+      "description": "Thank you for contacting Tobitex Solar Enterprises, We Deal on all types of Solar equipments,such as...",
+      "url": "https://jiji.ng/ajah/power-equipments/jinko-solar-panels-650w-gsbK4S3L4eSz1t5bqFiwbyUt.html?page=1&pos=11&cur_pos=11&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "55473658",
+      "name": "650watts Original Anti Shading Longi Solar Panels Bifaci.",
+      "price": 125000,
+      "location": "Shomolu",
+      "image": "https://pictures-nigeria.jijistatic.net/207980324_MzAwLTQwMC1lZGMyMjVlOTNh.jpg",
+      "description": "Thank you for contacting Tobitex Solar Enterprises, We Deal on all types of Solar equipments,such as...",
+      "url": "https://jiji.ng/shomolu/power-equipments/650watts-original-anti-shading-longi-solar-panels-bifaci-i0XtgfWg56h52JRUllfiTfwB.html?page=1&pos=12&cur_pos=12&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "53848158",
+      "name": "200w Solar Panel",
+      "price": 40000,
+      "location": "Ojo",
+      "image": "https://pictures-nigeria.jijistatic.net/200754979_MzAwLTQwMC0xODIxZjlhNzNj.jpg",
+      "description": "This panel provides excellent performance even in challenging weather conditions. Its high...",
+      "url": "https://jiji.ng/ojo/power-equipments/200w-solar-panel-uNUqtArbst0vte5hKllHqqfp.html?page=1&pos=13&cur_pos=13&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "51989504",
+      "name": "Foldable Portable Solar Panel",
+      "price": 115000,
+      "location": "Ikeja",
+      "image": "https://pictures-nigeria.jijistatic.net/192774650_MzAwLTQwMC1jYTgyODBlOGJh.jpg",
+      "description": "Harness the power of the sun wherever you are with this compact, foldable portable solar panel....",
+      "url": "https://jiji.ng/ikeja/power-equipments/foldable-portable-solar-panel-hjDDAacqOql14bOsYE0TZF4c.html?page=1&pos=14&cur_pos=14&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    },
+    {
+      "id": "49024346",
+      "name": "Canadian Solar Panels",
+      "price": 125000,
+      "location": "Dutse-Jigawa",
+      "image": "https://pictures-nigeria.jijistatic.net/179469594_MzAwLTIyNS04YzhiNmM4NDRm.jpg",
+      "description": "High performance Canadian solar panels 600watt 144cells high voltage mono panels available",
+      "url": "https://jiji.ng/dutse-jigawa/power-equipments/canadian-solar-panels-dq0Obs0wjDKJOfiKCl4rbxsk.html?page=1&pos=15&cur_pos=15&ads_per_page=20&ads_count=37430&lid=k84lyo3DABNa_9is"
+    }
+  ],
+  "gen_small": [
+    {
+      "id": "50288547",
+      "name": "Maxmech 15kva Generator",
+      "price": 900000,
+      "location": "Lekki",
+      "image": "https://pictures-nigeria.jijistatic.net/185123754_MzAwLTM5OC1jMWI1MjgzM2Iy.jpg",
+      "description": "This a maxmech 15kva best petrol generator and its a  copper coil , payment on delivery nationwide",
+      "url": "https://jiji.ng/lekki/power-equipments/maxmech-15kva-generator-yvdudGiiqptXt3hdxcOmol9v.html?page=1&pos=1&cur_pos=1&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "52851743",
+      "name": "Powerful Perkins 15kva Generator \u2013 Soundproof Efficient",
+      "price": 1430000,
+      "location": "Ajah",
+      "image": "https://pictures-nigeria.jijistatic.net/196501671_MzAwLTQwMC01N2NiOTA4NGFj.jpg",
+      "description": "Reliable 15kVA Perkins diesel generator suitable for homes, hotels, and offices. Silent operation...",
+      "url": "https://jiji.ng/ajah/power-equipments/powerful-perkins-15kva-generator-soundproof-efficient-BaTuIZqevJ5WRmMFq5lYR3ug.html?page=1&pos=2&cur_pos=2&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "49761404",
+      "name": "Honda 15kva Generator Set With Key Start Remote Control 100% Copper",
+      "price": 960000,
+      "location": "Ajah",
+      "image": "https://pictures-nigeria.jijistatic.net/182741699_MzAwLTQwMC0yN2Y3YWJkNGE1.jpg",
+      "description": "Japanese Honda\nPetrol generator \n100% pure copper coil \nKey start & Remote control \n2.5mm copper...",
+      "url": "https://jiji.ng/ajah/power-equipments/honda-15kva-generator-set-with-key-start-remote-control-100-copper-mxTDHONsLwAxxfaUu7SGdBaT.html?page=1&pos=3&cur_pos=3&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "56330081",
+      "name": "MAXMECH 17000ET 15KVA Generator \u2013 Copper Coil & Pay on Delivery",
+      "price": 1200000,
+      "location": "Umuahia",
+      "image": "https://pictures-nigeria.jijistatic.net/211764648_MzAwLTQwMC0yOWE3ZTllYWUz.jpg",
+      "description": "Maxmech 15kva \u2013 power you can depend on! \nget the maxmech rfs-17000et three-phase petrol generator...",
+      "url": "https://jiji.ng/umuahia/power-equipments/maxmech-17000et-15kva-generator-copper-coil-pay-on-delivery-oXJcWS2roLmGasoDvZWLPSUW.html?page=1&pos=4&cur_pos=4&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "53292851",
+      "name": "Premium Silent Perkins 15kva Generator With Excellent Performance",
+      "price": 1465000,
+      "location": "Ipaja",
+      "image": "https://pictures-nigeria.jijistatic.net/198467370_MzAwLTQwMC05ZWY5ODdiNWIw.jpg",
+      "description": "Built with a strong Perkins engine, this 15KVA diesel generator offers dependable backup power and...",
+      "url": "https://jiji.ng/ayobo-ipaja/power-equipments/premium-silent-perkins-15kva-generator-with-excellent-performance-bym77PKFbWuVQv0wbPR3ybbz.html?page=1&pos=5&cur_pos=5&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "53298366",
+      "name": "Kemage 15kva Generator",
+      "price": 900000,
+      "location": "Wuse",
+      "image": "https://pictures-nigeria.jijistatic.net/198490917_MzAwLTIyNS0zYjhlNTRkNDli.jpg",
+      "description": "It can carry 3 pieces 1.5hp air conditioner with fridges and freezers. 100 % copper coil with 2...",
+      "url": "https://jiji.ng/wuse/power-equipments/kemage-15kva-generator-fy9OQoMxUU1CTn1eYRhX50Vr.html?page=1&pos=6&cur_pos=6&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "55972396",
+      "name": "Perkins 15KVA Generator \u2013 Invest in Reliable Electricity",
+      "price": 4400000,
+      "location": "Yaba",
+      "image": "https://pictures-nigeria.jijistatic.net/210159467_MzAwLTIyNS0yOGQ4ZjFjNzU4.jpg",
+      "description": "This 15kva Perkins soundproof diesel generator is made with high quality standards using reliable...",
+      "url": "https://jiji.ng/yaba/power-equipments/perkins-15kva-generator-invest-in-reliable-electricity-pavBwfus8aHTPDSGXl3C32qx.html?page=1&pos=7&cur_pos=7&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "55964567",
+      "name": "Perkins 15KVA Generator \u2013 Quality Power for Every Need",
+      "price": 4400000,
+      "location": "Lagos Island (Eko)",
+      "image": "https://pictures-nigeria.jijistatic.net/210157011_MzAwLTIyNS03YWNhM2FiNWZl.jpg",
+      "description": "This 15kva Perkins soundproof diesel generator is made with high quality standards using reliable...",
+      "url": "https://jiji.ng/lagos-island-west/power-equipments/perkins-15kva-generator-quality-power-for-every-need-uvHHyzVh8K1Acd3JPLIyL49i.html?page=1&pos=8&cur_pos=8&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "52385889",
+      "name": "Uk Standard Perkins 15kva Generator \u2013 Silent Operation Guaranteed",
+      "price": 4900000,
+      "location": "Ado-Odo/Ota",
+      "image": "https://pictures-nigeria.jijistatic.net/194498785_MzAwLTQwMC1jMTEyOWE5NDQ3.jpg",
+      "description": "15KVA Perkins silent generator with advanced soundproofing system. Operates quietly while delivering...",
+      "url": "https://jiji.ng/ado-odo-ota/power-equipments/uk-standard-perkins-15kva-generator-silent-operation-guaranteed-ynalgIBXB9aPZFYjR01ppCzq.html?page=1&pos=9&cur_pos=9&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "54168725",
+      "name": "Perkins Soundproof 15kva Generator",
+      "price": 1280000,
+      "location": "Lekki",
+      "image": "https://pictures-nigeria.jijistatic.net/203906457_MzAwLTM5OC0xMmZlYzE0ZjE5.jpg",
+      "description": "Perkins diesel generator soundproof \nLow consumption of diesel \n100%copper wire\nSingle phase \nYellow...",
+      "url": "https://jiji.ng/lekki/power-equipments/perkins-soundproof-15kva-generator-5ipQIRxtMrakJhwj26gcni7f.html?page=1&pos=10&cur_pos=10&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "53597618",
+      "name": "Perkins 15kva Generator for Reliable Backup Electricity",
+      "price": 1300000,
+      "location": "Ibadan",
+      "image": "https://pictures-nigeria.jijistatic.net/199719828_MzAwLTQwMC1mMTUwMDY5YmI1.jpg",
+      "description": "Designed to provide stable power output for sensitive electronics and appliances",
+      "url": "https://jiji.ng/ibadan/power-equipments/perkins-15kva-generator-for-reliable-backup-electricity-zLGUCkw3wVJQ0Q1kC2yMgYlN.html?page=1&pos=11&cur_pos=11&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "53795217",
+      "name": "New Perkins 15kva Generator- Soundproofed",
+      "price": 4100000,
+      "location": "Egbe/Idimu",
+      "image": "https://pictures-nigeria.jijistatic.net/200537248_MzAwLTQwMC1iNDcwMzBkYzUw.jpg",
+      "description": "The Perkins 15kVA range of generator sets is designed to power your every need. Suitable for use in...",
+      "url": "https://jiji.ng/egbe-idimu/power-equipments/new-perkins-15kva-generator-soundproofed-kxzMXeKkcjEcJREABqB5wi5U.html?page=1&pos=12&cur_pos=12&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "45073472",
+      "name": "Retech 15kva Generator",
+      "price": 5000000,
+      "location": "Ikeja",
+      "image": "https://pictures-nigeria.jijistatic.net/161888028_MzAwLTQ0OS0xYjNiODkzYzNjLTE.jpg",
+      "description": "Dealers in all kinds of quality generator, comes wirh warranty",
+      "url": "https://jiji.ng/ikeja/power-equipments/retech-15kva-generator-B3WM5gCmLzPt31VlS6SN0HYO.html?page=1&pos=13&cur_pos=13&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "49521040",
+      "name": "Off-Grid Power Solution \u2013 Perkins 15kva Generator",
+      "price": 4400000,
+      "location": "Lekki",
+      "image": "https://pictures-nigeria.jijistatic.net/181683640_MzAwLTQzMC0wMWU3Y2IzMzE3.jpg",
+      "description": "Our Perkins Diesel Generators Are Known For Their Reliability and High Quality Modern Designs, We...",
+      "url": "https://jiji.ng/lekki/power-equipments/off-grid-power-solution-perkins-15kva-generator-g5kxVR5H0FKYc6hbJBA3w2M0.html?page=1&pos=14&cur_pos=14&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    },
+    {
+      "id": "52851507",
+      "name": "Best Quality Perkins 15kva Generator for Companies",
+      "price": 1480000,
+      "location": "Wuse",
+      "image": "https://pictures-nigeria.jijistatic.net/196500743_MzAwLTQwMC0xY2FhYzQ0NzA2.jpg",
+      "description": "Original 15kVA Perkins soundproof generator delivering steady and clean electricity with 100% copper...",
+      "url": "https://jiji.ng/wuse/power-equipments/best-quality-perkins-15kva-generator-for-companies-zpt17Pb1NIKTjtiMPGsrWTE0.html?page=1&pos=15&cur_pos=15&ads_per_page=18&ads_count=4558&lid=DHfDUmm2DGyochuL"
+    }
+  ],
+  "gen_medium": [
+    {
+      "id": "50906462",
+      "name": "100kva Perkins Generator Set Available{Free Installation Within Lagos",
+      "price": 9900000,
+      "location": "Apapa",
+      "image": "https://pictures-nigeria.jijistatic.net/187935400_MzAwLTI0My04NmMxNTk2ZjU0.jpg",
+      "description": "Brand new Perkins diesel soundproof generator \n100kva full capacity \n100% copper wire\nThree phase...",
+      "url": "https://jiji.ng/apapa/power-equipments/100kva-perkins-generator-set-available-free-installation-within-lagos-HOHWUOdPEX3pS4XpjStFkSG.html?page=1&pos=1&cur_pos=1&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "50068999",
+      "name": "100kva Perkins Generator",
+      "price": 7900000,
+      "location": "Lekki",
+      "image": "https://pictures-nigeria.jijistatic.net/184571528_MzAwLTIyNS04ZmI2YWYyNDQ3LTI.jpg",
+      "description": "Almost new 100kva marapco perkins generator. 3000 running hours very affordable with 1 year...",
+      "url": "https://jiji.ng/lekki/power-equipments/100kva-perkins-generator-9ZlkLu4PbmFpYgwzrC6y94w9.html?page=1&pos=2&cur_pos=2&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "53852393",
+      "name": "Heavy Duty 100kva Perkins Generator With Low Maintenance- 3phase",
+      "price": 8500000,
+      "location": "Victoria Island",
+      "image": "https://pictures-nigeria.jijistatic.net/200773754_MzAwLTU4NS1iNTlkZThhOTkx.jpg",
+      "description": "* Power Output: 100 kVA (Prime Power)\n* Engine Type: Perkins, Diesel-powered, 4-cylinder\n*...",
+      "url": "https://jiji.ng/victoria-island/power-equipments/heavy-duty-100kva-perkins-generator-with-low-maintenance-3phase-8WxdRpm9txMbihcVXiBbIRRi.html?page=1&pos=3&cur_pos=3&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "52622098",
+      "name": "Silent 100kva Perkins Generator for Shopping Malls",
+      "price": 8900000,
+      "location": "Eko Atlantic",
+      "image": "https://pictures-nigeria.jijistatic.net/195482786_MzAwLTI0OC1hNDEwODdkOTdl.jpg",
+      "description": "Upgrade your power infrastructure with the industry-leading Perkins 100kVA Soundproof Diesel...",
+      "url": "https://jiji.ng/eko-atlantic/power-equipments/silent-100kva-perkins-generator-for-shopping-malls-mZQ77ZrrIif1n50CZSSCyic6.html?page=1&pos=4&cur_pos=4&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "53848783",
+      "name": "Rugged 100kva Perkins Generator For Industrial Use- Brand New",
+      "price": 8600000,
+      "location": "Maryland",
+      "image": "https://pictures-nigeria.jijistatic.net/200767207_MzAwLTU3Mi04ODk0NzRiZDFh.jpg",
+      "description": "* Power Output: 100 kVA (Prime Power)\n* Engine Type: Perkins, Diesel-powered, 4-cylinder\n*...",
+      "url": "https://jiji.ng/maryland/power-equipments/rugged-100kva-perkins-generator-for-industrial-use-brand-new-8cUYoD8JB7oGkovcZ0fV5zTT.html?page=1&pos=5&cur_pos=5&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "53828524",
+      "name": "100kva Perkins Generator With 2-year Warranty",
+      "price": 8700000,
+      "location": "Surulere",
+      "image": "https://pictures-nigeria.jijistatic.net/200675042_MzAwLTY2Ny01ZGZjMWJlZjgx.jpg",
+      "description": "* Power Output: 100 kVA (Prime Power)\n* Engine Type: Perkins, Diesel-powered, 4-cylinder\n*...",
+      "url": "https://jiji.ng/surulere/power-equipments/100kva-perkins-generator-with-2-year-warranty-7QioGpuyRYjWMEoxyVxrb4eg.html?page=1&pos=6&cur_pos=6&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "53852496",
+      "name": "100kva Perkins Generator With Exceptional Durability",
+      "price": 8600000,
+      "location": "Orile",
+      "image": "https://pictures-nigeria.jijistatic.net/200774244_MzAwLTU2MS04NzU4NWVkZTli.jpg",
+      "description": "* Power Output: 100 kVA (Prime Power)\n* Engine Type: Perkins, Diesel-powered, 4-cylinder\n*...",
+      "url": "https://jiji.ng/orile/power-equipments/100kva-perkins-generator-with-exceptional-durability-kl3kLSmkVMSLkbe8vxaCDu8c.html?page=1&pos=7&cur_pos=7&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "46924842",
+      "name": "100kva Perkins Generator Soundproof Brand New 100%Copper",
+      "price": 10500000,
+      "location": "Anambra East",
+      "image": "https://pictures-nigeria.jijistatic.net/170184887_MzAwLTM5OC1hMDBiMjJhNDk5LTE.jpg",
+      "description": "100kva Perkins generator soundproof 2 years warranty, 100%copper coil .",
+      "url": "https://jiji.ng/anambra-east/power-equipments/100kva-perkins-generator-soundproof-brand-new-100-copper-hwtRPHC2W0ESXqAAr0AzziBs.html?page=1&pos=8&cur_pos=8&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "55061010",
+      "name": "100kva Perkins Generator Reduces of Noise and Give U Quieter View",
+      "price": 12500000,
+      "location": "Michika",
+      "image": "https://pictures-nigeria.jijistatic.net/206134867_MzAwLTIyNS1hMjc1YTU5ZjM5.jpg",
+      "description": "Brand New 100kva perkins soundproof, Low Fuel consumption \n Low fuel consumption, durable copper...",
+      "url": "https://jiji.ng/michika/power-equipments/100kva-perkins-generator-reduces-of-noise-and-give-u-quieter-view-acftFQAW0EmSKdgjwv1bwhad.html?page=1&pos=9&cur_pos=9&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "53827101",
+      "name": "Brand New 100kva Perkins Generator for Sale \u2013 Silent Type",
+      "price": 8700000,
+      "location": "Alimosho",
+      "image": "https://pictures-nigeria.jijistatic.net/200667398_MzAwLTY2Ny0yNjcwNzYxM2Jj.jpg",
+      "description": "* Power Output: 100 kVA (Prime Power)\n* Engine Type: Perkins, Diesel-powered, 4-cylinder\n*...",
+      "url": "https://jiji.ng/alimosho/power-equipments/brand-new-100kva-perkins-generator-for-sale-silent-type-bvxDKJaHhn419uItIuLJQBJp.html?page=1&pos=10&cur_pos=10&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "48689280",
+      "name": "100kva Perkins Generator",
+      "price": 12600000,
+      "location": "Gombe LGA",
+      "image": "https://pictures-nigeria.jijistatic.net/177977100_MzAwLTIyMC1kYTIyMzIzMTk1.jpg",
+      "description": "40kva perkins Soundproof generator \nVoltage::415/240V,400/230V.\nFREQUENCY::50 Hz.\nPower...",
+      "url": "https://jiji.ng/gombe-imo/power-equipments/100kva-perkins-generator-94IshiQga6jJ3FLmkpPaPsaR.html?page=1&pos=11&cur_pos=11&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "53967307",
+      "name": "12 Hour Tank for 100kva Perkins Generator",
+      "price": 10000000,
+      "location": "Lekki",
+      "image": "https://pictures-nigeria.jijistatic.net/201271541_MzAwLTIyNS03NzE4ZWEzZThi.jpg",
+      "description": "Save on diesel with this fuel-efficient 100kVA Perkins generator. Consumes approx. 0.8-1.5L/hr...",
+      "url": "https://jiji.ng/lekki/power-equipments/12-hour-tank-for-100kva-perkins-generator-z7gZlsTdpFZs1VYrLREWRp2V.html?page=1&pos=12&cur_pos=12&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "48689319",
+      "name": "100kva Perkins Generator",
+      "price": 12500000,
+      "location": "Arochukwu",
+      "image": "https://pictures-nigeria.jijistatic.net/177977317_MzAwLTIxMC03ZGVjMDQ5NDBh.jpg",
+      "description": "100kva perkins Soundproof generator \nFREQUENCY::50 Hz.\nPower...",
+      "url": "https://jiji.ng/arochukwu/power-equipments/100kva-perkins-generator-mIMFG5regZsF1nWHGd1LQ1H1.html?page=1&pos=13&cur_pos=13&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "47302684",
+      "name": "100kva Perkins Generator",
+      "price": 13000000,
+      "location": "Ohafia",
+      "image": "https://pictures-nigeria.jijistatic.net/171861420_MzAwLTIzOC1mNmFiOWM2YTAw.jpg",
+      "description": "Perfectly working England 100kva Perkins generator... \nStanford autonator 100% copper.\nIt has...",
+      "url": "https://jiji.ng/ohafia/power-equipments/100kva-perkins-generator-f5mRPZadC3yKdwj5vZA8wCRa.html?page=1&pos=14&cur_pos=14&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    },
+    {
+      "id": "48100063",
+      "name": "100kva Perkins Generator",
+      "price": 12500000,
+      "location": "Zaria",
+      "image": "https://pictures-nigeria.jijistatic.net/175358763_MzAwLTQwMC1mMzYzZTlmOTY0.jpg",
+      "description": "100kva perkins Soundproof Generator",
+      "url": "https://jiji.ng/zaria/power-equipments/100kva-perkins-generator-wRsGgrAH9rJOg231zscECBub.html?page=1&pos=15&cur_pos=15&ads_per_page=19&ads_count=7198&lid=0rFdlO_C3Dy1wrXM"
+    }
+  ],
+  "gen_big": [
+    {
+      "id": "47901195",
+      "name": "350kva Perkins Generator Direct England",
+      "price": 37000000,
+      "location": "Bomadi",
+      "image": "https://pictures-nigeria.jijistatic.net/174509497_MzAwLTIyNS02NDdlZGUyZThh.jpg",
+      "description": "350kva Perkins soundproof generator \nThis is 350kva Perkins soundproof generator \nMade in England...",
+      "url": "https://jiji.ng/bomadi/power-equipments/350kva-perkins-generator-direct-england-51Qpy1rXhxlDQRRTcjp71RPn.html?page=1&pos=1&cur_pos=1&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "52146085",
+      "name": "350 Kva Perkins Generator",
+      "price": 18000000,
+      "location": "Lagos State",
+      "image": "https://pictures-nigeria.jijistatic.net/193444870_MzAwLTQwMC1mNjU2M2FiZjZl.jpg",
+      "description": "Clean 350kva generator for rental or sale",
+      "url": "https://jiji.ng/lagos/power-equipments/350-kva-perkins-generator-zevk6dYQTBwvhEgoRZ8AqaFt.html?page=1&pos=2&cur_pos=2&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "50180890",
+      "name": "England Perkins 350kva Perkins Generator",
+      "price": 36000000,
+      "location": "Bonny",
+      "image": "https://pictures-nigeria.jijistatic.net/184629106_MzAwLTI5Ni0wZjhlYzc5ZmQy.jpg",
+      "description": "England Perkins 350KVA high Quality Performance Perkins Engine\nStandard 100% Copper\nTwo years...",
+      "url": "https://jiji.ng/bonny/power-equipments/england-perkins-350kva-perkins-generator-xg3x0g9wocetb05hDMMAcA3a.html?page=1&pos=3&cur_pos=3&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "53065388",
+      "name": "Tough, Dependable and Electric Start 350kva Perkins Generator",
+      "price": 30000000,
+      "location": "Lekki",
+      "image": "https://pictures-nigeria.jijistatic.net/197435714_MzAwLTIyNS1lMTRlMGI1Njli.jpg",
+      "description": "A solid investment for long-term power stability.\nINSIDE THE SYSTEM:\n High-capacity diesel engine\n...",
+      "url": "https://jiji.ng/lekki/power-equipments/tough-dependable-and-electric-start-350kva-perkins-generator-r1BZ8XB1NJIX3IOy67dlcCsa.html?page=1&pos=4&cur_pos=4&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "46393105",
+      "name": "350kva Perkins Generator Soundproof Brand New 100%Copper",
+      "price": 33000000,
+      "location": "Garki 1",
+      "image": "https://pictures-nigeria.jijistatic.net/167831767_MzAwLTM5OC1lZDU1YjY5MGY0LTE.jpg",
+      "description": "Buy and enjoy our England Perkins generator soundproof, free installation, best price.",
+      "url": "https://jiji.ng/garki-i/power-equipments/350kva-perkins-generator-soundproof-brand-new-100-copper-wmWW3oY5ZVhYulqBXr7LmsUb.html?page=1&pos=5&cur_pos=5&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "53134277",
+      "name": "350kva Perkins Generator \u2013 Zero Hours, Maximum Efficiency",
+      "price": 27500000,
+      "location": "Surulere",
+      "image": "https://pictures-nigeria.jijistatic.net/197748212_MzAwLTQwMC00NGI3NjI5MTBk.jpg",
+      "description": "Brand new 350kVA soundproof Perkins generator available for industrial, commercial, and estate use....",
+      "url": "https://jiji.ng/surulere/power-equipments/350kva-perkins-generator-zero-hours-maximum-efficiency-eXgEl4meDFiOXc8N5ophVBCH.html?page=1&pos=6&cur_pos=6&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "46394535",
+      "name": "Strong 350kva Perkins Generator Soundproof Brand New",
+      "price": 35500000,
+      "location": "Katsina",
+      "image": "https://pictures-nigeria.jijistatic.net/167839343_MzAwLTM5OC0wNWNkNWNjMTMwLTE.jpg",
+      "description": "England made 100%copper with 2 years warranty brandnew, available now , free installation and free...",
+      "url": "https://jiji.ng/katsina-lga/power-equipments/strong-350kva-perkins-generator-soundproof-brand-new-xieLplc67glWe2CoxfcuO0TN.html?page=1&pos=7&cur_pos=7&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "53135199",
+      "name": "Durable 350kva Perkins Generator for Heavy Power Needs",
+      "price": 27500000,
+      "location": "Isolo",
+      "image": "https://pictures-nigeria.jijistatic.net/197752288_MzAwLTQwMC02MzcxNzUzNmZm.jpg",
+      "description": "Brand new 350kVA soundproof Perkins generator available for industrial, commercial, and estate use....",
+      "url": "https://jiji.ng/isolo/power-equipments/durable-350kva-perkins-generator-for-heavy-power-needs-A6djvrvr5Ys7BclyucJirNsw.html?page=1&pos=8&cur_pos=8&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "43046776",
+      "name": "Clean 350kva Perkins Generator",
+      "price": 23000000,
+      "location": "Ikeja",
+      "image": "https://pictures-nigeria.jijistatic.net/152694176_MzAwLTIyNS03MTk2NDgzZGM3.jpg",
+      "description": "Very clean and perfect. Standard engine,  copper coil. Absolutely nothing to fix",
+      "url": "https://jiji.ng/ikeja/power-equipments/clean-350kva-perkins-generator-62jKYpTsrUcvNRbykjyzjVsi.html?page=1&pos=9&cur_pos=9&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "46423953",
+      "name": "350kva England Soundproof 350kva Perkins Generator",
+      "price": 29580000,
+      "location": "Port-Harcourt",
+      "image": "https://pictures-nigeria.jijistatic.net/167971513_MzAwLTUzMy1hNTE4NjM1MGJl.jpg",
+      "description": "Original England kva Perkins generator \n% coper \nBrushless Autonator \nIt has computer module panel...",
+      "url": "https://jiji.ng/port-harcourt/power-equipments/350kva-england-soundproof-350kva-perkins-generator-slRfuFnpUyKMYCa0jTza600f.html?page=1&pos=10&cur_pos=10&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "46394179",
+      "name": "Brand New 350kva Perkins Generator Soundproof 1 Year Warrant",
+      "price": 31000000,
+      "location": "Ajah",
+      "image": "https://pictures-nigeria.jijistatic.net/167837595_MzAwLTM5OC0yMzExODc3OTAyLTE.jpg",
+      "description": "We have it now for pick up, 350kva Perkins England generator soundproof, 100%copper , free...",
+      "url": "https://jiji.ng/ajah/power-equipments/brand-new-350kva-perkins-generator-soundproof-1-year-warrant-dEtrCysv3xwqAVocB4kXR9ib.html?page=1&pos=11&cur_pos=11&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "46393166",
+      "name": "350kva Perkins Generator Soundproof 2 Years Warranty New One",
+      "price": 32000000,
+      "location": "Ajah",
+      "image": "https://pictures-nigeria.jijistatic.net/167832113_MzAwLTM5OC03MGE5ODk1YzQxLTE.jpg",
+      "description": "Available for pick up, we deliver nationwide with free installation best price.",
+      "url": "https://jiji.ng/ajah/power-equipments/350kva-perkins-generator-soundproof-2-years-warranty-new-one-CdEFgT4azkHlWNwW6mzE3Hru.html?page=1&pos=12&cur_pos=12&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "46275409",
+      "name": "350kva Perkins Generator",
+      "price": 38000000,
+      "location": "Ikeja",
+      "image": "https://pictures-nigeria.jijistatic.net/167317148_MzAwLTIyNS0wN2Q2MzcwZTYxLTE.jpg",
+      "description": "Dealers in all of generator and electronics",
+      "url": "https://jiji.ng/ikeja/power-equipments/350kva-perkins-generator-mnR7Vp6dqOjjokPcsUNvjD7x.html?page=1&pos=13&cur_pos=13&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    },
+    {
+      "id": "53612103",
+      "name": "350kva Perkins Generator",
+      "price": 32300000,
+      "location": "Magodo",
+      "image": "https://pictures-nigeria.jijistatic.net/199784107_MzAwLTMwMC0yZThmMTdkMGY0.jpg",
+      "description": "Can be used for private & commercial use",
+      "url": "https://jiji.ng/magodo/power-equipments/350kva-perkins-generator-xnSOCoQ8ocBtbCk2GSA7VBMg.html?page=1&pos=14&cur_pos=14&ads_per_page=14&ads_count=685&lid=zykMkg7kb7zPJkNX"
+    }
+  ]
+}
