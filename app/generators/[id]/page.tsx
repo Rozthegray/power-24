@@ -49,7 +49,7 @@ export default function GeneratorDetailPage() {
       <main className="max-w-6xl mx-auto px-4 py-12 grid lg:grid-cols-12 gap-10">
         <div className="lg:col-span-6 space-y-3">
           <div className="aspect-[4/3] bg-neutral-100 rounded-sm overflow-hidden border border-neutral-200">
-            <img src={activeImg} alt={gen.name} className="w-full h-full object-cover" />
+            <img src={activeImg} alt={gen.name} style={{ mixBlendMode: "multiply" }} className="w-full h-full object-contain p-3" />
           </div>
           <div className="grid grid-cols-4 gap-2.5">
             {gallery.map((img, idx) => (
@@ -61,7 +61,7 @@ export default function GeneratorDetailPage() {
                   activeImg === img ? "border-red-600" : "border-neutral-200 opacity-75 hover:opacity-100"
                 }`}
               >
-                <img src={img} alt={`${gen.name} view ${idx + 1}`} className="w-full h-full object-cover" />
+                <img src={img} alt={`${gen.name} view ${idx + 1}`} style={{ mixBlendMode: "multiply" }} className="w-full h-full object-contain p-3" />
               </button>
             ))}
           </div>
