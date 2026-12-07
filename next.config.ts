@@ -15,8 +15,18 @@ const nextConfig: NextConfig = {
 
   // ─── Production image optimisation ───────────────────────
   images: {
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
-    remotePatterns: [], // No external images in MVP
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+      },
+      {
+        protocol: "https",
+        hostname: "**",
+      },
+    ],
   },
 
   // ─── Reduce attack surface: disable x-powered-by ─────────
