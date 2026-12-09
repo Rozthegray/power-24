@@ -19,7 +19,7 @@ const SOLAR_SLIDES: HeroSlideItem[] = [
     telemetry: "51.2V DC • Pure Sine Wave • Paystack & WhatsApp Ready",
     glow: "radial-gradient(circle at 72% 45%, rgba(245, 158, 11, 0.14) 0%, rgba(250, 204, 21, 0.04) 40%, rgba(255, 255, 255, 0) 70%)",
     image:
-      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
+      "/products/felicity-10kva-10kwh-kit.jpg",
     imgTransform: "scale(1) translateY(0px)",
     refs: [
       {
@@ -55,7 +55,7 @@ const SOLAR_SLIDES: HeroSlideItem[] = [
     telemetry: "230V AC Output • <10ms Transfer • MPPT Tracking",
     glow: "radial-gradient(circle at 68% 45%, rgba(245, 158, 11, 0.12) 0%, rgba(29, 29, 31, 0.03) 42%, rgba(255, 255, 255, 0) 72%)",
     image:
-      "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=1200&q=80",
+      "/products/deye-12kva-hybrid.jpg",
     imgTransform: "scale(1.03) translateX(-6px)",
     refs: [
       {
@@ -80,7 +80,7 @@ const SOLAR_SLIDES: HeroSlideItem[] = [
     telemetry: "Active BMS • Thermal Protection • Deep-Cycle Ready",
     glow: "radial-gradient(circle at 72% 52%, rgba(234, 179, 8, 0.16) 0%, rgba(245, 158, 11, 0.04) 40%, rgba(255, 255, 255, 0) 70%)",
     image:
-      "https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=1200&q=80",
+      "/products/felicity-10kwh-lithium.jpg",
     imgTransform: "scale(1.02) translateY(-4px)",
     gridSpecs: [
       { label: "Banks", value: "5kWh–60kWh" },
@@ -111,7 +111,7 @@ const SOLAR_SLIDES: HeroSlideItem[] = [
     telemetry: "Mono & Bifacial Panels • All-in-One Kits • 24/7 AI Sizing",
     glow: "radial-gradient(circle at 65% 38%, rgba(245, 158, 11, 0.13) 0%, rgba(255, 255, 255, 0.4) 42%, rgba(255, 255, 255, 0) 72%)",
     image:
-      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=80",
+      "/products/jinko-750w-bifacial.jpg",
     imgTransform: "scale(0.99) translateY(3px)",
     gridSpecs: [
       { label: "Panels", value: "100W–750W" },

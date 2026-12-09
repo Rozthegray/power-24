@@ -19,7 +19,7 @@ const GEN_SLIDES: HeroSlideItem[] = [
     telemetry: "10kVA–1000kVA • 42-Point Load Tested • Lagos & Abuja Stock",
     glow: "radial-gradient(circle at 72% 45%, rgba(220, 38, 38, 0.13) 0%, rgba(239, 68, 68, 0.04) 40%, rgba(255, 255, 255, 0) 70%)",
     image:
-      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80",
+      "/products/perkins-150kva-sp.jpg",
     imgTransform: "scale(1) translateY(0px)",
     refs: [
       {
@@ -55,7 +55,7 @@ const GEN_SLIDES: HeroSlideItem[] = [
     telemetry: "3-Phase Industrial • Voltage Stability • Rapid Dispatch",
     glow: "radial-gradient(circle at 68% 45%, rgba(220, 38, 38, 0.12) 0%, rgba(29, 29, 31, 0.03) 42%, rgba(255, 255, 255, 0) 72%)",
     image:
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "/products/perkins-1000kva-sp.jpg",
     imgTransform: "scale(1.03) translateX(-6px)",
     refs: [
       {
@@ -80,7 +80,7 @@ const GEN_SLIDES: HeroSlideItem[] = [
     telemetry: "Lagos Yard Stock • Proforma Invoice & AI Sizing",
     glow: "radial-gradient(circle at 72% 52%, rgba(220, 38, 38, 0.15) 0%, rgba(239, 68, 68, 0.04) 40%, rgba(255, 255, 255, 0) 70%)",
     image:
-      "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+      "/products/perkins-250kva-sp.jpg",
     imgTransform: "scale(1.02) translateY(-4px)",
     gridSpecs: [
       { label: "Capacities", value: "6.9–1000kVA" },
@@ -111,7 +111,7 @@ const GEN_SLIDES: HeroSlideItem[] = [
     telemetry: "Live Catalog • Instant Quote Bag • 24/7 AI Sizing",
     glow: "radial-gradient(circle at 65% 38%, rgba(220, 38, 38, 0.13) 0%, rgba(255, 255, 255, 0.4) 42%, rgba(255, 255, 255, 0) 72%)",
     image:
-      "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80",
+      "/products/perkins-500kva-sp.jpg",
     imgTransform: "scale(0.99) translateY(3px)",
     gridSpecs: [
       { label: "Units", value: `${GENERATOR_PRODUCTS.length} Ready` },
