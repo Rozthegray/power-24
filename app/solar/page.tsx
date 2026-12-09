@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { SOLAR_PRODUCTS, SolarProduct, formatNaira } from "@/lib/catalog";
 import TursanHeroSlider, { HeroSlideItem } from "@/components/TursanHeroSlider";
+import ProductGalleryPreview from "@/components/ProductGalleryPreview";
 import VoiceAgentModal from "@/components/VoiceAgentModal";
 import CheckoutDrawer, { CheckoutItem } from "@/components/CheckoutDrawer";
 
@@ -342,21 +343,14 @@ export default function SolarPage() {
               className="bg-white/85 backdrop-blur-md border border-black/10 hover:border-amber-400 rounded-3xl p-4 flex flex-col justify-between transition shadow-2xs"
             >
               <div>
-                <Link
-                  href={`/solar/${p.id}`}
-                  className="block relative aspect-[4/3] bg-[#F5F5F7] rounded-2xl overflow-hidden mb-3"
-                >
-                  <img
-                    src={p.image}
+                <Link href={`/solar/${p.id}`} className="block">
+                  <ProductGalleryPreview
+                    primaryImage={p.image}
+                    images={p.images}
                     alt={p.name}
-                    style={{ mixBlendMode: "multiply" }}
-                    className="w-full h-full object-contain p-2"
+                    badge={p.badge}
+                    badgeClassName="bg-amber-400 text-[#1D1D1F]"
                   />
-                  {p.badge && (
-                    <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-400 text-[#1D1D1F] text-[10px] font-bold">
-                      {p.badge}
-                    </span>
-                  )}
                 </Link>
                 <span className="text-[11px] font-mono text-amber-700">
                   {p.location} • {p.condition}

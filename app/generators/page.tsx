@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { GENERATOR_PRODUCTS, GeneratorProduct, formatNaira } from "@/lib/catalog";
 import TursanHeroSlider, { HeroSlideItem } from "@/components/TursanHeroSlider";
+import ProductGalleryPreview from "@/components/ProductGalleryPreview";
 import VoiceAgentModal from "@/components/VoiceAgentModal";
 import CheckoutDrawer, { CheckoutItem } from "@/components/CheckoutDrawer";
 
@@ -261,19 +262,14 @@ export default function GeneratorsPage() {
               className="bg-white/85 backdrop-blur-md border border-black/10 hover:border-red-500 rounded-3xl p-5 flex flex-col justify-between transition shadow-2xs"
             >
               <div>
-                <Link
-                  href={`/generators/${g.id}`}
-                  className="block relative h-48 bg-[#F5F5F7] rounded-2xl overflow-hidden mb-4"
-                >
-                  <img
-                    src={g.image}
+                <Link href={`/generators/${g.id}`} className="block">
+                  <ProductGalleryPreview
+                    primaryImage={g.image}
+                    images={g.images}
                     alt={g.name}
-                    style={{ mixBlendMode: "multiply" }}
-                    className="w-full h-full object-contain p-2"
+                    badge={`${g.kva} ? ${g.condition}`}
+                    badgeClassName="bg-red-600 text-white font-mono"
                   />
-                  <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-red-600 text-white font-mono text-[10px] font-bold">
-                    {g.kva} • {g.condition}
-                  </span>
                 </Link>
                 <span className="text-[11px] font-mono text-red-700">
                   {g.location}

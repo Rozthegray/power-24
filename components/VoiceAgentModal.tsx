@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import {
@@ -16,20 +16,26 @@ interface VoiceAgentModalProps {
   brandName: string;
 }
 
-const WELCOME_MESSAGES: Record<VoiceAgentModalProps["niche"], { role: string; greeting: string; initials: string }> = {
+const WELCOME_MESSAGES: Record<
+  VoiceAgentModalProps["niche"],
+  { role: string; greeting: string; initials: string }
+> = {
   solar: {
     role: "AI Solar Sales Engineer",
-    greeting: "Hello! Welcome to SunGrid NG. Tell me the appliances you want to power and your city, and I'll recommend the best solar setup and help you complete your order.",
+    greeting:
+      "Hello! Welcome to SunGrid NG. Tell me the appliances you want to power and your city, and I'll recommend the best solar setup and help you complete your order.",
     initials: "SG",
   },
   generators: {
     role: "AI Industrial Power Engineer",
-    greeting: "Welcome to NaijaPower.NG. Let me know the kVA capacity you need and your delivery state—I'll quote our load-tested Perkins/CAT units and prepare your order.",
+    greeting:
+      "Welcome to NaijaPower.NG. Let me know the kVA capacity you need and your delivery state — I'll quote our load-tested Perkins/CAT units and prepare your order.",
     initials: "NP",
   },
   realestate: {
     role: "AI Senior Acquisition Advisor",
-    greeting: "Welcome to Havenly Nigeria. Share your preferred location and budget—I'll walk you through our verified C of O properties and book your inspection.",
+    greeting:
+      "Welcome to Havenly Nigeria. Share your preferred location and budget — I'll walk you through our verified C of O properties and book your inspection.",
     initials: "HN",
   },
 };
@@ -58,7 +64,9 @@ function WhatsAppCallScreen({
   }, [isConnected]);
 
   const formatTimer = (secs: number) => {
-    const mins = Math.floor(secs / 60).toString().padStart(2, "0");
+    const mins = Math.floor(secs / 60)
+      .toString()
+      .padStart(2, "0");
     const rem = (secs % 60).toString().padStart(2, "0");
     return `${mins}:${rem}`;
   };
@@ -76,8 +84,14 @@ function WhatsAppCallScreen({
     <div className="bg-[#0B141A] text-white rounded-sm overflow-hidden flex flex-col justify-between min-h-[460px] p-6 relative">
       <div className="text-center space-y-1">
         <div className="inline-flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-widest text-emerald-400">
-          <span className={`w-2 h-2 rounded-full ${isConnected ? "bg-emerald-400 animate-pulse" : "bg-amber-400"}`} />
-          <span>{isConnected ? "End-to-End Encrypted AI Call" : "Calling..."}</span>
+          <span
+            className={`w-2 h-2 rounded-full ${
+              isConnected ? "bg-emerald-400 animate-pulse" : "bg-amber-400"
+            }`}
+          />
+          <span>
+            {isConnected ? "End-to-End Encrypted AI Call" : "Calling..."}
+          </span>
         </div>
         <h3 className="text-xl font-bold tracking-tight pt-1">{brandName}</h3>
         <p className="text-xs text-slate-400">{info.role}</p>
@@ -95,17 +109,22 @@ function WhatsAppCallScreen({
             </>
           )}
           <div className="relative w-20 h-20 rounded-full bg-emerald-700 border-2 border-emerald-400 flex items-center justify-center shadow-lg">
-            <span className="text-2xl font-extrabold tracking-tight text-white">{info.initials}</span>
+            <span className="text-2xl font-extrabold tracking-tight text-white">
+              {info.initials}
+            </span>
           </div>
         </div>
 
         <div className="mt-6 bg-white/5 border border-white/10 rounded-sm p-3.5 text-center max-w-xs">
-          <p className="text-xs text-slate-200 leading-relaxed">&ldquo;{info.greeting}&rdquo;</p>
+          <p className="text-xs text-slate-200 leading-relaxed">
+            &ldquo;{info.greeting}&rdquo;
+          </p>
         </div>
 
         {micError && (
           <p className="mt-3 text-[11px] text-amber-300 text-center">
-            Microphone blocked by browser. Tap the lock icon in your address bar to allow Mic access.
+            Microphone blocked by browser. Tap the lock icon in your address bar
+            to allow Mic access.
           </p>
         )}
       </div>
@@ -158,14 +177,15 @@ export default function VoiceAgentModal({
         const res = await fetch("/api/livekit-token", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ niche }),
+          body: JSON.stringify({ niche, brandName }),
         });
 
         if (!res.ok) throw new Error("Failed to get LiveKit token");
         const data = await res.json();
         if (!cancelled) setToken(data.token);
       } catch {
-        if (!cancelled) setError("Could not connect to 24/7 AI Agent. Try again.");
+        if (!cancelled)
+          setError("Could not connect to 24/7 AI Agent. Try again.");
       }
     }
 
@@ -173,7 +193,7 @@ export default function VoiceAgentModal({
     return () => {
       cancelled = true;
     };
-  }, [isOpen, niche]);
+  }, [isOpen, niche, brandName]);
 
   if (!isOpen) return null;
 
@@ -187,7 +207,10 @@ export default function VoiceAgentModal({
         {error && (
           <div className="p-6 text-center space-y-4">
             <p className="text-xs text-red-400">{error}</p>
-            <button onClick={onClose} className="px-4 py-2 bg-white/10 text-white text-xs rounded-sm">
+            <button
+              onClick={onClose}
+              className="px-4 py-2 bg-white/10 text-white text-xs rounded-sm"
+            >
               Close
             </button>
           </div>
@@ -214,7 +237,11 @@ export default function VoiceAgentModal({
             onDisconnected={onClose}
           >
             <RoomAudioRenderer />
-            <WhatsAppCallScreen brandName={brandName} niche={niche} onEndCall={onClose} />
+            <WhatsAppCallScreen
+              brandName={brandName}
+              niche={niche}
+              onEndCall={onClose}
+            />
           </LiveKitRoom>
         )}
       </div>
