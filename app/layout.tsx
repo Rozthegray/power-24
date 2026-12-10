@@ -1,3 +1,4 @@
+import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 // ============================================================
 // app/layout.tsx
 // Root layout. Metadata, viewport, security meta tags.
@@ -6,6 +7,19 @@
 import type { Metadata, Viewport } from "next";
 import SiteFooter from "@/components/SiteFooter";
 import "./globals.css";
+
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  weight: ["400", "500", "600", "700", "800"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
+  weight: ["400", "500", "600", "700"],
+});
 
 export const metadata: Metadata = {
   title: "Power 24 — Solar Quotes for Nigeria",
@@ -47,7 +61,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en-NG" suppressHydrationWarning>
+    <html lang="en-NG" suppressHydrationWarning className={`${jakarta.variable} ${jetbrainsMono.variable} antialiased`}>
       <head>
         {/* Security meta tags */}
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
@@ -60,7 +74,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
       </head>
-      <body className="antialiased">{children}
+      <body className="font-sans bg-[#FBFBFD] text-[#1D1D1F] antialiased selection:bg-amber-200 selection:text-[#1D1D1F]">{children}
         <SiteFooter /></body>
     </html>
   );

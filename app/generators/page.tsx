@@ -175,7 +175,7 @@ export default function GeneratorsPage() {
   return (
     <div className="min-h-screen bg-[#F5F5F7] text-[#1D1D1F]">
       <header className="sticky top-0 inset-x-0 z-40 bg-white/80 backdrop-blur-xl border-b border-black/5">
-        <div className="max-w-7xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between gap-3">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-3">
           <Link href="/generators" className="flex items-center gap-2.5 shrink-0">
             <span className="w-2.5 h-2.5 rounded-full bg-red-600" />
             <span className="font-semibold tracking-tight text-sm sm:text-base">
@@ -222,7 +222,7 @@ export default function GeneratorsPage() {
         onAgentAction={() => setAgentOpen(true)}
       />
 
-      <section id="catalog" className="max-w-7xl mx-auto px-4 sm:px-8 py-14">
+      <section id="catalog" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div>
             <p className="text-xs font-mono uppercase tracking-widest text-red-600 font-semibold">

@@ -3,7 +3,7 @@
 export default function SiteFooter() {
   return (
     <footer className="bg-[#F5F5F7] border-t border-black/10 text-[#1D1D1F]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
         {/* Top Trust Guarantees */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 pb-8 border-b border-black/10 text-xs">
           <div>

@@ -253,7 +253,7 @@ export default function SolarPage() {
   return (
     <div className="min-h-screen bg-[#F5F5F7] text-[#1D1D1F]">
       <header className="sticky top-0 inset-x-0 z-40 bg-white/80 backdrop-blur-xl border-b border-black/5">
-        <div className="max-w-7xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between gap-3">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-3">
           <Link href="/solar" className="flex items-center gap-2.5 shrink-0">
             <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
             <span className="font-semibold tracking-tight text-sm sm:text-base">
@@ -300,7 +300,7 @@ export default function SolarPage() {
         onAgentAction={() => setAgentOpen(true)}
       />
 
-      <section id="catalog" className="max-w-7xl mx-auto px-4 sm:px-8 py-14">
+      <section id="catalog" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div>
             <p className="text-xs font-mono uppercase tracking-widest text-amber-700 font-semibold">
@@ -387,7 +387,7 @@ export default function SolarPage() {
       </section>
 
       <section id="calculator" className="bg-white/70 border-t border-black/10 py-14">
-        <div className="max-w-7xl mx-auto px-4 sm:px-8 grid lg:grid-cols-12 gap-8 items-start">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-7 bg-white border border-black/10 rounded-3xl p-6 space-y-5 shadow-2xs">
             <div>
               <span className="text-xs font-mono uppercase tracking-widest text-amber-700 font-semibold">

@@ -22,7 +22,7 @@ export default function RealEstatePage() {
   return (
     <div className="min-h-screen bg-[#F8F6F1] text-[#181A18]">
       <header className="sticky top-0 z-40 bg-[#F8F6F1]/95 backdrop-blur-md border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <Link href="/realestate">
             <span className="font-serif text-2xl font-semibold text-[#162B22] block leading-none">Havenly</span>
             <span className="text-[10px] uppercase tracking-[0.2em] text-[#8C5A3C] font-medium">Lagos • Abuja • Enugu</span>
@@ -43,7 +43,7 @@ export default function RealEstatePage() {
       <section className="relative min-h-[480px] flex items-center overflow-hidden border-b border-black/10">
         <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=80" alt="Luxury home" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#F8F6F1] via-[#F8F6F1]/90 to-transparent" />
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 w-full py-16">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16">
           <div className="max-w-xl">
             <p className="text-xs uppercase tracking-[0.22em] text-[#8C5A3C] font-semibold mb-3">16 Verified Architectural Listings</p>
             <h1 className="font-serif text-4xl sm:text-6xl font-medium leading-[1.08]">
@@ -64,7 +64,7 @@ export default function RealEstatePage() {
         </div>
       </section>
 
-      <section id="properties" className="py-16 max-w-7xl mx-auto px-4 sm:px-8">
+      <section id="properties" className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
           <div>
             <p className="text-xs uppercase tracking-[0.22em] text-[#8C5A3C] font-semibold mb-1">Verified Portfolio</p>
