@@ -4,6 +4,7 @@
 // ============================================================
 
 import type { Metadata, Viewport } from "next";
+import SiteFooter from "@/components/SiteFooter";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -59,7 +60,8 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">{children}
+        <SiteFooter /></body>
     </html>
   );
 }
