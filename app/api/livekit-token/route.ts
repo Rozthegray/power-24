@@ -1,5 +1,6 @@
-import { AccessToken } from "livekit-server-sdk";
+﻿import { AccessToken } from "livekit-server-sdk";
 import { NextRequest, NextResponse } from "next/server";
+import { getNicheKnowledge } from "@/lib/niche-knowledge";
 
 export async function POST(req: NextRequest) {
   try {
@@ -14,8 +15,10 @@ export async function POST(req: NextRequest) {
     }
 
     const body = await req.json().catch(() => ({}));
-    const niche = body?.niche || "solar";
-    const roomName = `${niche}-demo-${Date.now()}`;
+    const config = getNicheKnowledge(body?.niche);
+    const productContext =
+      typeof body?.productContext === "string" ? body.productContext : undefined;
+    const roomName = `${config.niche}-demo-${Date.now()}`;
 
     const at = new AccessToken(apiKey, apiSecret, {
       identity: `prospect-${Math.floor(Math.random() * 10000)}`,
@@ -26,10 +29,20 @@ export async function POST(req: NextRequest) {
       room: roomName,
       canPublish: true,
       canSubscribe: true,
+      canPublishData: true,
     });
-    at.metadata = JSON.stringify({ niche });
 
-    return NextResponse.json({ token: await at.toJwt(), roomName });
+    at.metadata = JSON.stringify({
+      niche: config.niche,
+      brandName: config.brandName,
+      ...(productContext ? { productContext } : {}),
+    });
+
+    return NextResponse.json({
+      token: await at.toJwt(),
+      roomName,
+      nicheConfig: config,
+    });
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Unknown error";
     return NextResponse.json({ error: message }, { status: 500 });

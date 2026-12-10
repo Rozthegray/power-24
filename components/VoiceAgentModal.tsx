@@ -1,19 +1,22 @@
 ﻿"use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   LiveKitRoom,
   RoomAudioRenderer,
   useConnectionState,
   useLocalParticipant,
+  useRoomContext,
 } from "@livekit/components-react";
 import { ConnectionState } from "livekit-client";
+import type { NicheKnowledgeConfig } from "@/lib/niche-knowledge";
 
 interface VoiceAgentModalProps {
   isOpen: boolean;
   onClose: () => void;
   niche: "solar" | "generators" | "realestate";
   brandName: string;
+  productContext?: string;
 }
 
 const WELCOME_MESSAGES: Record<
@@ -29,7 +32,7 @@ const WELCOME_MESSAGES: Record<
   generators: {
     role: "AI Industrial Power Engineer",
     greeting:
-      "Welcome to NaijaPower.NG. Let me know the kVA capacity you need and your delivery state — I'll quote our load-tested Perkins/CAT units and prepare your order.",
+      "Welcome to NaijaPower.NG. Let me know the kVA capacity you need and your delivery state — I'll quote our load-tested Perkins/FG Wilson units and prepare your order.",
     initials: "NP",
   },
   realestate: {
@@ -43,16 +46,22 @@ const WELCOME_MESSAGES: Record<
 function WhatsAppCallScreen({
   brandName,
   niche,
+  nicheConfig,
+  productContext,
   onEndCall,
 }: {
   brandName: string;
   niche: VoiceAgentModalProps["niche"];
+  nicheConfig: NicheKnowledgeConfig | null;
+  productContext?: string;
   onEndCall: () => void;
 }) {
+  const room = useRoomContext();
   const connectionState = useConnectionState();
   const { isMicrophoneEnabled, localParticipant } = useLocalParticipant();
   const [seconds, setSeconds] = useState(0);
   const [micError, setMicError] = useState(false);
+  const sentContextRef = useRef(false);
 
   const isConnected = connectionState === ConnectionState.Connected;
   const info = WELCOME_MESSAGES[niche];
@@ -63,10 +72,30 @@ function WhatsAppCallScreen({
     return () => clearInterval(timer);
   }, [isConnected]);
 
+  useEffect(() => {
+    if (!isConnected || sentContextRef.current || !nicheConfig) return;
+    sentContextRef.current = true;
+    const payload = JSON.stringify({
+      type: "niche_context",
+      niche: nicheConfig.niche,
+      brandName: nicheConfig.brandName,
+      greeting: nicheConfig.greeting,
+      systemPrompt: nicheConfig.systemPrompt,
+      knowledgeBase: nicheConfig.knowledgeBase,
+      productContext: productContext || null,
+    });
+    try {
+      room.localParticipant.publishData(new TextEncoder().encode(payload), {
+        reliable: true,
+        topic: "niche-context",
+      });
+    } catch {
+      // Ignore if data channel is unavailable
+    }
+  }, [isConnected, nicheConfig, productContext, room]);
+
   const formatTimer = (secs: number) => {
-    const mins = Math.floor(secs / 60)
-      .toString()
-      .padStart(2, "0");
+    const mins = Math.floor(secs / 60).toString().padStart(2, "0");
     const rem = (secs % 60).toString().padStart(2, "0");
     return `${mins}:${rem}`;
   };
@@ -89,9 +118,7 @@ function WhatsAppCallScreen({
               isConnected ? "bg-emerald-400 animate-pulse" : "bg-amber-400"
             }`}
           />
-          <span>
-            {isConnected ? "End-to-End Encrypted AI Call" : "Calling..."}
-          </span>
+          <span>{isConnected ? "End-to-End Encrypted AI Call" : "Calling..."}</span>
         </div>
         <h3 className="text-xl font-bold tracking-tight pt-1">{brandName}</h3>
         <p className="text-xs text-slate-400">{info.role}</p>
@@ -123,8 +150,7 @@ function WhatsAppCallScreen({
 
         {micError && (
           <p className="mt-3 text-[11px] text-amber-300 text-center">
-            Microphone blocked by browser. Tap the lock icon in your address bar
-            to allow Mic access.
+            Microphone blocked by browser. Tap the lock icon in your address bar to allow Mic access.
           </p>
         )}
       </div>
@@ -159,13 +185,16 @@ export default function VoiceAgentModal({
   onClose,
   niche,
   brandName,
+  productContext,
 }: VoiceAgentModalProps) {
   const [token, setToken] = useState<string | null>(null);
+  const [nicheConfig, setNicheConfig] = useState<NicheKnowledgeConfig | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     if (!isOpen) {
       setToken(null);
+      setNicheConfig(null);
       setError(null);
       return;
     }
@@ -177,12 +206,15 @@ export default function VoiceAgentModal({
         const res = await fetch("/api/livekit-token", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ niche, brandName }),
+          body: JSON.stringify({ niche, brandName, productContext }),
         });
 
         if (!res.ok) throw new Error("Failed to get LiveKit token");
         const data = await res.json();
-        if (!cancelled) setToken(data.token);
+        if (!cancelled) {
+          setToken(data.token);
+          setNicheConfig(data.nicheConfig || null);
+        }
       } catch {
         if (!cancelled)
           setError("Could not connect to 24/7 AI Agent. Try again.");
@@ -193,7 +225,7 @@ export default function VoiceAgentModal({
     return () => {
       cancelled = true;
     };
-  }, [isOpen, niche, brandName]);
+  }, [isOpen, niche, brandName, productContext]);
 
   if (!isOpen) return null;
 
@@ -240,6 +272,8 @@ export default function VoiceAgentModal({
             <WhatsAppCallScreen
               brandName={brandName}
               niche={niche}
+              nicheConfig={nicheConfig}
+              productContext={productContext}
               onEndCall={onClose}
             />
           </LiveKitRoom>
