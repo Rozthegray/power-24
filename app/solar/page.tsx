@@ -1,5 +1,5 @@
 "use client";
-
+import SolarCalculator from '@/components/SolarCalculator';
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { SOLAR_PRODUCTS, SolarProduct, formatNaira } from "@/lib/catalog";
