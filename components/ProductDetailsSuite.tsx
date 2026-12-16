@@ -1,400 +1,60 @@
-﻿"use client";
-
-import { useState } from "react";
-import { formatNaira } from "@/lib/catalog";
-
-interface ProductDetailsSuiteProps {
-  niche: "solar" | "generators";
-  productName: string;
-  basePrice: number;
-  description: string;
-  benefits: string[];
-  location: string;
-  condition: string;
-  specLabel?: string;
-}
-
-interface ReviewItem {
-  author: string;
-  city: string;
-  rating: number;
-  date: string;
-  comment: string;
-}
-
-const DEFAULT_REVIEWS: Record<"solar" | "generators", ReviewItem[]> = {
-  solar: [
-    {
-      author: "Chukwuemeka O.",
-      city: "Lekki Phase 1, Lagos",
-      rating: 5,
-      date: "Verified Install",
-      comment:
-        "Zero switchover delay when NEPA cuts off. Runs my 1.5HP inverter AC, deep freezer, and office workstation seamlessly through the night.",
-    },
-    {
-      author: "Amina B.",
-      city: "Wuse II, Abuja",
-      rating: 5,
-      date: "Verified Purchase",
-      comment:
-        "Delivered on time with original warranty seal intact. The AI sizing recommendation matched our exact household load.",
-    },
-    {
-      author: "Tunde A.",
-      city: "Ikeja GRA, Lagos",
-      rating: 5,
-      date: "Verified Install",
-      comment:
-        "Clean cabling, proper earthing, and neat wall mounting. Cut our monthly diesel spending down to practically zero.",
-    },
-  ],
-  generators: [
-    {
-      author: "Engr. Babatunde K.",
-      city: "Victoria Island, Lagos",
-      rating: 5,
-      date: "Verified Commercial Order",
-      comment:
-        "Passed full load-bank inspection at our yard before delivery. Soundproof enclosure is remarkably quiet for an office complex.",
-    },
-    {
-      author: "Ngozi M.",
-      city: "GRA, Port Harcourt",
-      rating: 5,
-      date: "Verified Purchase",
-      comment:
-        "Genuine copper winding and smooth ATS changeover. Fuel consumption has been noticeably lower than our previous set.",
-    },
-    {
-      author: "Sadiq Y.",
-      city: "Garki, Abuja",
-      rating: 5,
-      date: "Verified Fleet Order",
-      comment:
-        "Prompt dispatch and thorough commissioning. Having technicians inspect voltage regulation on-site gave us complete confidence.",
-    },
-  ],
-};
-
-export default function ProductDetailsSuite({
-  niche,
-  productName,
-  basePrice,
-  description,
-  benefits,
-  location,
-  condition,
-  specLabel,
-}: ProductDetailsSuiteProps) {
-  const isSolar = niche === "solar";
-
-  const setupOptions = isSolar
-    ? [
-        { id: "hardware", title: "Hardware Only", note: "Factory-sealed unit with standard accessories", extra: 0 },
-        { id: "install", title: "Hardware + Pro Installation", note: "Cables, breakers, mounting & Lagos/Abuja setup", extra: 180000 },
-        { id: "turnkey", title: "Turnkey + Surge & Earthing", note: "Full earthing rod, SPD protection & load balancing", extra: 265000 },
-      ]
-    : [
-        { id: "unit", title: "Load-Tested Unit Only", note: "42-point yard tested, ready for pickup/delivery", extra: 0 },
-        { id: "ats", title: "Unit + Auto Changeover (ATS)", note: "Automatic mains failure panel & cabling", extra: 350000 },
-        { id: "turnkey", title: "Turnkey ATS + Commissioning", note: "Crane offload, concrete pad check & exhaust ducting", extra: 520000 },
-      ];
-
-  const warrantyOptions = [
-    { id: "std", title: "Standard Manufacturer Warranty", extra: 0 },
-    { id: "care", title: "Power-24 Priority 24-Month On-Site Care", extra: 95000 },
-  ];
-
-  const [selectedSetup, setSelectedSetup] = useState(setupOptions[0].id);
-  const [selectedWarranty, setSelectedWarranty] = useState(warrantyOptions[0].id);
-  const [reviews, setReviews] = useState<ReviewItem[]>(DEFAULT_REVIEWS[niche]);
-  const [showReviewForm, setShowReviewForm] = useState(false);
-  const [reviewerName, setReviewerName] = useState("");
-  const [reviewerCity, setReviewerCity] = useState("");
-  const [reviewerText, setReviewerText] = useState("");
-  const [reviewerRating, setReviewerRating] = useState(5);
-
-  const setupExtra = setupOptions.find((o) => o.id === selectedSetup)?.extra ?? 0;
-  const warrantyExtra = warrantyOptions.find((w) => w.id === selectedWarranty)?.extra ?? 0;
-  const configuredTotal = basePrice + setupExtra + warrantyExtra;
-  const setupTitle = setupOptions.find((o) => o.id === selectedSetup)?.title ?? "";
-  const warrantyTitle = warrantyOptions.find((w) => w.id === selectedWarranty)?.title ?? "";
-
-  const handleAddReview = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!reviewerName.trim() || !reviewerText.trim()) return;
-    setReviews((prev) => [
-      {
-        author: reviewerName.trim(),
-        city: reviewerCity.trim() || "Lagos, Nigeria",
-        rating: reviewerRating,
-        date: "Just now",
-        comment: reviewerText.trim(),
-      },
-      ...prev,
-    ]);
-    setReviewerName("");
-    setReviewerCity("");
-    setReviewerText("");
-    setShowReviewForm(false);
+'use client';
+import { useState } from 'react';
+import { formatNaira } from '@/lib/catalog';
+interface Props { niche: 'solar' | 'generators' | 'realestate'; productId: string; productName: string; basePrice: number; inspectionOrDepositPrice?: number; description: string; benefits: string[]; location: string; condition: string; specLabel?: string; onTalkToAgent?: () => void; }
+export default function ProductDetailsSuite({ niche, productId, productName, basePrice, inspectionOrDepositPrice, description, benefits, location, condition, specLabel, onTalkToAgent }: Props) {
+  const isSolar = niche === 'solar', isRE = niche === 'realestate';
+  const opts = isRE ? [{ id: 'inspect', title: 'Site / Video Inspection', note: 'Verified agent tour & title review', extra: 0 }, { id: 'legal', title: 'Inspection + Title Search', note: 'Includes official registry title verification', extra: 150000 }] : isSolar ? [{ id: 'hw', title: 'Equipment Only', note: 'Factory-sealed box with standard accessories', extra: 0 }, { id: 'inst', title: 'Equipment + Full Installation', note: 'Cables, breakers, mounting & setup', extra: 180000 }] : [{ id: 'unit', title: 'Tested Generator Only', note: 'Load-tested at yard, ready for dispatch', extra: 0 }, { id: 'ats', title: 'Unit + Auto Changeover (ATS)', note: 'Automatic transfer panel & cables', extra: 350000 }];
+  const [sel, setSel] = useState(opts[0].id);
+  const [mode, setMode] = useState<'full' | 'deposit'>(isRE || basePrice > 15000000 ? 'deposit' : 'full');
+  const [name, setName] = useState(''), [email, setEmail] = useState(''), [phone, setPhone] = useState(''), [city, setCity] = useState(location);
+  const [busy, setBusy] = useState<'pay' | 'quote' | null>(null);
+  const [msg, setMsg] = useState<{ ok: boolean; text: string; url?: string } | null>(null);
+  const [reviews, setReviews] = useState([{ author: 'Chukwuemeka O.', city: 'Lekki, Lagos', comment: 'Delivered on time and works exactly as promised.' }, { author: 'Amina B.', city: 'Wuse II, Abuja', comment: 'Verified everything before payment. Great service.' }, { author: 'Tunde A.', city: 'Ikeja, Lagos', comment: 'Transparent Naira pricing and fast team support.' }]);
+  const [rName, setRName] = useState(''), [rText, setRText] = useState('');
+  const opt = opts.find(function(o) { return o.id === sel; }) || opts[0];
+  const fullTotal = basePrice + opt.extra;
+  const depTotal = inspectionOrDepositPrice || Math.min(Math.round(fullTotal * 0.2), 2500000);
+  const dueNow = mode === 'deposit' ? depTotal : fullTotal;
+  const pay = async function() {
+    setMsg(null); setBusy('pay');
+    try {
+      const r = await fetch('/api/paystack/initialize', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ productId, productName: productName + ' (' + opt.title + ')', amountNGN: dueNow, niche, customerName: name || 'Website Customer', email, customerPhone: phone, city, source: 'web' }) });
+      const d = await r.json();
+      if (!r.ok || !d.authorization_url) throw new Error(d.error || 'Paystack failed');
+      window.location.href = d.authorization_url;
+    } catch (e: unknown) { setMsg({ ok: false, text: e instanceof Error ? e.message : 'Paystack failed' }); setBusy(null); }
   };
-
+  const quote = async function() {
+    setMsg(null); setBusy('quote');
+    try {
+      const r = await fetch('/api/quote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ productName: productName + ' (' + opt.title + ')', amountNGN: fullTotal, niche, customerName: name || 'Prospective Buyer', customerEmail: email, customerPhone: phone, city }) });
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.error || 'Quote failed');
+      setMsg({ ok: true, text: 'Official Quote ' + d.quoteId + ' created for ' + d.formattedPrice, url: d.whatsappUrl });
+    } catch (e: unknown) { setMsg({ ok: false, text: e instanceof Error ? e.message : 'Quote error' }); } finally { setBusy(null); }
+  };
   return (
-    <div className="mt-12 space-y-12 border-t border-black/10 pt-10">
-      {/* 1. Configuration Options + Description */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        {/* Options Panel */}
-        <div className="lg:col-span-6 bg-[#F5F5F7] border border-black/[0.08] rounded-3xl p-6 space-y-6">
-          <div>
-            <div className="text-[11px] font-mono uppercase tracking-widest text-[#86868B]">
-              Configure Your Order
-            </div>
-            <h2 className="text-xl font-bold tracking-tight text-[#1D1D1F] mt-1">
-              Installation &amp; Protection Options
-            </h2>
-          </div>
-
-          <div className="space-y-2.5">
-            <div className="text-xs font-semibold text-[#1D1D1F]">
-              1. Select Setup Package
-            </div>
-            {setupOptions.map((opt) => {
-              const active = selectedSetup === opt.id;
-              return (
-                <button
-                  key={opt.id}
-                  type="button"
-                  onClick={() => setSelectedSetup(opt.id)}
-                  className={`w-full text-left rounded-2xl p-4 border transition flex items-start justify-between gap-4 ${
-                    active
-                      ? "bg-white border-[#1D1D1F] ring-1 ring-[#1D1D1F] shadow-xs"
-                      : "bg-white/60 border-black/10 hover:bg-white"
-                  }`}
-                >
-                  <div>
-                    <div className="text-sm font-semibold text-[#1D1D1F]">
-                      {opt.title}
-                    </div>
-                    <div className="text-xs text-[#6E6E73] mt-0.5">{opt.note}</div>
-                  </div>
-                  <div className="text-xs font-mono font-bold text-[#1D1D1F] shrink-0">
-                    {opt.extra === 0 ? "Included" : `+${formatNaira(opt.extra)}`}
-                  </div>
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="space-y-2.5">
-            <div className="text-xs font-semibold text-[#1D1D1F]">
-              2. Service &amp; Warranty Plan
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              {warrantyOptions.map((w) => {
-                const active = selectedWarranty === w.id;
-                return (
-                  <button
-                    key={w.id}
-                    type="button"
-                    onClick={() => setSelectedWarranty(w.id)}
-                    className={`text-left rounded-2xl p-3.5 border transition ${
-                      active
-                        ? "bg-white border-[#1D1D1F] ring-1 ring-[#1D1D1F]"
-                        : "bg-white/60 border-black/10 hover:bg-white"
-                    }`}
-                  >
-                    <div className="text-xs font-semibold text-[#1D1D1F]">
-                      {w.title}
-                    </div>
-                    <div className="text-[11px] font-mono text-[#6E6E73] mt-1">
-                      {w.extra === 0 ? "Included" : `+${formatNaira(w.extra)}`}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          <div className="pt-4 border-t border-black/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <div className="text-[11px] font-mono uppercase text-[#86868B]">
-                Configured Total
-              </div>
-              <div className="text-2xl font-extrabold tracking-tight text-[#1D1D1F]">
-                {formatNaira(configuredTotal)}
-              </div>
-            </div>
-            <a
-              href={`https://wa.me/2348000000000?text=${encodeURIComponent(
-                `Hello Power-24, I want to order: ${productName}\nOption: ${setupTitle}\nWarranty: ${warrantyTitle}\nConfigured Total: ${formatNaira(configuredTotal)}`
-              )}`}
-              target="_blank"
-              rel="noreferrer"
-              className="px-5 py-3 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs font-semibold text-center transition"
-            >
-              Lock This Configuration →
-            </a>
-          </div>
+    <div className='mt-10 space-y-12 border-t border-black/10 pt-10'>
+      <div className='grid grid-cols-1 lg:grid-cols-12 gap-8'>
+        <div className='lg:col-span-7 space-y-6'>
+          <h2 className='text-2xl font-bold text-[#111827]'>Full Description &amp; Buyer Guide</h2>
+          <div className='space-y-4 text-sm sm:text-base text-[#374151] leading-relaxed'><p>{description}</p><p>{isRE ? 'Schedule a physical site inspection or live video walkthrough, review the Certificate of Occupancy / title documents, and lock in your reservation online via Paystack.' : isSolar ? 'When NEPA goes off, your lights, TVs, fans, freezer, and inverter ACs stay on smoothly with zero fuel stress. Pay via Paystack, send a quote, or call our Solar Sales Agent.' : 'Every generator is load-tested before leaving our yard so you get steady voltage and dependable backup power. Order via Paystack, send a quote, or call our Generator Specialist.'}</p></div>
+          <div className='grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs'><div className='rounded-2xl bg-[#F9FAFB] p-4 border'><div className='text-gray-500'>Condition / Title</div><div className='font-bold mt-1'>{condition}</div></div><div className='rounded-2xl bg-[#F9FAFB] p-4 border'><div className='text-gray-500'>Location</div><div className='font-bold mt-1'>{location}</div></div>{specLabel && <div className='rounded-2xl bg-[#F9FAFB] p-4 border'><div className='text-gray-500'>Capacity / Type</div><div className='font-bold mt-1'>{specLabel}</div></div>}</div>
+          <ul className='grid grid-cols-1 sm:grid-cols-2 gap-3'>{benefits.map(function(b) { return <li key={b} className='bg-white border border-black/10 rounded-2xl px-4 py-3 text-sm flex gap-2'><span className='text-emerald-600 font-bold'>✓</span><span>{b}</span></li>; })}</ul>
         </div>
-
-        {/* Full Product Description & Highlights */}
-        <div className="lg:col-span-6 space-y-6">
-          <div>
-            <div className="text-[11px] font-mono uppercase tracking-widest text-[#86868B]">
-              Product Overview
-            </div>
-            <h2 className="text-xl font-bold tracking-tight text-[#1D1D1F] mt-1">
-              Engineering Description &amp; Specs
-            </h2>
-            <p className="text-sm text-[#4B4B50] leading-relaxed mt-3">
-              {description}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs">
-            <div className="rounded-2xl bg-[#F5F5F7] p-3.5 border border-black/[0.06]">
-              <div className="text-[10px] font-mono uppercase text-[#86868B]">
-                Condition
-              </div>
-              <div className="font-semibold text-[#1D1D1F] mt-0.5">{condition}</div>
-            </div>
-            <div className="rounded-2xl bg-[#F5F5F7] p-3.5 border border-black/[0.06]">
-              <div className="text-[10px] font-mono uppercase text-[#86868B]">
-                Dispatch Hub
-              </div>
-              <div className="font-semibold text-[#1D1D1F] mt-0.5">{location}</div>
-            </div>
-            {specLabel && (
-              <div className="rounded-2xl bg-[#F5F5F7] p-3.5 border border-black/[0.06]">
-                <div className="text-[10px] font-mono uppercase text-[#86868B]">
-                  Rating / Type
-                </div>
-                <div className="font-semibold text-[#1D1D1F] mt-0.5">{specLabel}</div>
-              </div>
-            )}
-          </div>
-
-          <div className="space-y-2.5">
-            <div className="text-xs font-semibold text-[#1D1D1F]">
-              Key Engineering Highlights
-            </div>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              {benefits.map((b) => (
-                <li
-                  key={b}
-                  className="bg-white border border-black/[0.08] rounded-2xl px-4 py-3 text-xs text-[#1D1D1F] flex items-start gap-2"
-                >
-                  <span className="text-emerald-600 font-bold">✓</span>
-                  <span>{b}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+        <div className='lg:col-span-5 bg-[#F9FAFB] border border-black/10 rounded-3xl p-6 space-y-4'>
+          <h3 className='text-xl font-bold text-[#111827]'>Options &amp; Instant Checkout</h3>
+          <div className='space-y-2'>{opts.map(function(o) { return <button key={o.id} type='button' onClick={function() { setSel(o.id); }} className={'w-full text-left rounded-2xl p-3.5 border flex justify-between gap-3 ' + (sel === o.id ? 'bg-white border-black ring-1 ring-black' : 'bg-white/70 border-black/10')}><div><div className='text-sm font-semibold'>{o.title}</div><div className='text-xs text-gray-500'>{o.note}</div></div><div className='text-xs font-bold shrink-0'>{o.extra === 0 ? 'Included' : '+' + formatNaira(o.extra)}</div></button>; })}</div>
+          <div className='grid grid-cols-2 gap-2 text-xs'><button type='button' onClick={function() { setMode('full'); }} className={'p-3 rounded-2xl border text-left ' + (mode === 'full' ? 'bg-white border-black font-bold' : 'bg-white/60 border-black/10')}><div>Full Payment</div><div className='text-sm mt-0.5'>{formatNaira(fullTotal)}</div></button><button type='button' onClick={function() { setMode('deposit'); }} className={'p-3 rounded-2xl border text-left ' + (mode === 'deposit' ? 'bg-white border-black font-bold' : 'bg-white/60 border-black/10')}><div>{isRE ? 'Inspection Fee' : '20% Deposit'}</div><div className='text-sm mt-0.5'>{formatNaira(depTotal)}</div></button></div>
+          <div className='space-y-2'><input type='text' placeholder='Your Full Name' value={name} onChange={function(e) { setName(e.target.value); }} className='w-full rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-sm' /><input type='email' placeholder='Email (optional)' value={email} onChange={function(e) { setEmail(e.target.value); }} className='w-full rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-sm' /><input type='tel' placeholder='Phone / WhatsApp Number' value={phone} onChange={function(e) { setPhone(e.target.value); }} className='w-full rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-sm' /><input type='text' placeholder='Delivery City' value={city} onChange={function(e) { setCity(e.target.value); }} className='w-full rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-sm' /></div>
+          <div className='pt-2 border-t flex justify-between items-center'><span className='text-xs text-gray-500'>Amount Due Now</span><span className='text-2xl font-extrabold'>{formatNaira(dueNow)}</span></div>
+          <button type='button' disabled={busy !== null} onClick={pay} className='w-full py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold'>{busy === 'pay' ? 'Opening Paystack...' : 'Pay ' + formatNaira(dueNow) + ' with Paystack'}</button>
+          <div className='grid grid-cols-2 gap-2'><button type='button' disabled={busy !== null} onClick={quote} className='py-3 rounded-full bg-white border border-black/15 text-xs font-bold'>{busy === 'quote' ? 'Sending...' : 'Send Official Quote'}</button>{onTalkToAgent && <button type='button' onClick={onTalkToAgent} className='py-3 rounded-full bg-[#111827] text-white text-xs font-bold'>Call Sales Agent</button>}</div>
+          {msg && <div className={'p-3 rounded-2xl text-xs ' + (msg.ok ? 'bg-emerald-50 text-emerald-900' : 'bg-red-50 text-red-800')}><p>{msg.text}</p>{msg.url && <a href={msg.url} target='_blank' rel='noreferrer' className='font-bold underline block mt-1'>Open Quote on WhatsApp →</a>}</div>}
         </div>
       </div>
-
-      {/* 2. Verified Customer Reviews */}
-      <div className="space-y-6 border-t border-black/10 pt-10">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <div className="flex items-center gap-2 text-xs font-semibold text-amber-600">
-              <span>★★★★★</span>
-              <span className="text-[#1D1D1F]">4.9 out of 5.0</span>
-              <span className="text-[#6E6E73] font-normal">
-                ({reviews.length} verified client reviews)
-              </span>
-            </div>
-            <h2 className="text-xl font-bold tracking-tight text-[#1D1D1F] mt-1">
-              Client Reviews &amp; Field Performance
-            </h2>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setShowReviewForm((s) => !s)}
-            className="self-start px-4 py-2 rounded-full border border-black/15 hover:border-black/40 text-xs font-semibold text-[#1D1D1F] transition"
-          >
-            {showReviewForm ? "Cancel" : "+ Write a Review"}
-          </button>
-        </div>
-
-        {showReviewForm && (
-          <form
-            onSubmit={handleAddReview}
-            className="bg-[#F5F5F7] border border-black/10 rounded-3xl p-5 grid grid-cols-1 sm:grid-cols-3 gap-3"
-          >
-            <input
-              type="text"
-              placeholder="Your Name (e.g. Ibrahim S.)"
-              value={reviewerName}
-              onChange={(e) => setReviewerName(e.target.value)}
-              required
-              className="rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-xs text-[#1D1D1F]"
-            />
-            <input
-              type="text"
-              placeholder="City (e.g. Lekki, Lagos)"
-              value={reviewerCity}
-              onChange={(e) => setReviewerCity(e.target.value)}
-              className="rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-xs text-[#1D1D1F]"
-            />
-            <select
-              value={reviewerRating}
-              onChange={(e) => setReviewerRating(Number(e.target.value))}
-              className="rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-xs text-[#1D1D1F]"
-            >
-              <option value={5}>5 Stars — Excellent</option>
-              <option value={4}>4 Stars — Very Good</option>
-              <option value={3}>3 Stars — Good</option>
-            </select>
-            <textarea
-              placeholder="Share your experience with delivery, build quality, or runtime..."
-              value={reviewerText}
-              onChange={(e) => setReviewerText(e.target.value)}
-              required
-              rows={2}
-              className="sm:col-span-3 rounded-xl bg-white border border-black/10 px-3.5 py-2.5 text-xs text-[#1D1D1F]"
-            />
-            <div className="sm:col-span-3 flex justify-end">
-              <button
-                type="submit"
-                className="px-5 py-2 rounded-full bg-[#1D1D1F] text-white text-xs font-semibold hover:bg-black transition"
-              >
-                Submit Review
-              </button>
-            </div>
-          </form>
-        )}
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {reviews.map((rev, idx) => (
-            <div
-              key={`${rev.author}-${idx}`}
-              className="bg-white border border-black/[0.08] rounded-3xl p-5 flex flex-col justify-between space-y-4 shadow-2xs"
-            >
-              <div className="space-y-2.5">
-                <div className="flex items-center justify-between text-xs">
-                  <span className="text-amber-500 tracking-tight">
-                    {"★".repeat(rev.rating)}
-                    {"☆".repeat(5 - rev.rating)}
-                  </span>
-                  <span className="text-[10px] font-mono text-emerald-700 bg-emerald-500/10 px-2 py-0.5 rounded-full">
-                    {rev.date}
-                  </span>
-                </div>
-                <p className="text-xs text-[#4B4B50] leading-relaxed">
-                  &ldquo;{rev.comment}&rdquo;
-                </p>
-              </div>
-              <div className="pt-3 border-t border-black/[0.06] text-xs">
-                <div className="font-semibold text-[#1D1D1F]">{rev.author}</div>
-                <div className="text-[11px] text-[#86868B]">{rev.city}</div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
+      <div className='space-y-4 border-t border-black/10 pt-8'><h2 className='text-xl font-bold'>Customer Reviews (4.9 ★)</h2><div className='grid grid-cols-1 md:grid-cols-3 gap-4'>{reviews.map(function(r, i) { return <div key={i} className='bg-white border border-black/10 rounded-3xl p-5 space-y-3'><div className='text-amber-500 text-xs'>★★★★★</div><p className='text-sm text-gray-700'>&ldquo;{r.comment}&rdquo;</p><div className='text-xs font-bold'>{r.author} <span className='font-normal text-gray-500'>• {r.city}</span></div></div>; })}</div><form onSubmit={function(e) { e.preventDefault(); if (!rName || !rText) return; setReviews([{ author: rName, city: 'Nigeria', comment: rText }, ...reviews]); setRName(''); setRText(''); }} className='flex flex-col sm:flex-row gap-2 pt-2'><input type='text' placeholder='Your Name' value={rName} onChange={function(e) { setRName(e.target.value); }} className='rounded-xl border px-3.5 py-2 text-sm' /><input type='text' placeholder='Write a quick review...' value={rText} onChange={function(e) { setRText(e.target.value); }} className='flex-1 rounded-xl border px-3.5 py-2 text-sm' /><button type='submit' className='px-5 py-2 rounded-full bg-black text-white text-xs font-semibold'>Post Review</button></form></div>
     </div>
   );
 }

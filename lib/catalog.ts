@@ -59,7 +59,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Best Value",
     image: "/products/itel-6kw-hybrid.jpg",
     images: ["/products/itel-6kw-hybrid.jpg"],
-    description: "The Itel IPV-6K48U Pro is a 6kW 48V hybrid solar inverter with dual AC output, fast MPPT solar charging, and high surge tolerance built for Nigerian grid fluctuations.",
+    description: "The Itel IPV-6K48U Pro is a 6kW 48V hybrid solar inverter with dual AC output, fast MPPT solar charging, and high surge tolerance built for Nigerian grid fluctuations. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Dual AC smart load output", "High-speed MPPT solar harvest", "Pure sine wave safe for inverter ACs", "2-Year Nigeria Warranty"],
   },
   {
@@ -72,7 +72,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Top Seller",
     image: "/products/felicity-10kwh-lithium.jpg",
     images: ["/products/felicity-10kwh-lithium.jpg"],
-    description: "Long-life 48V 10kWh LiFePO4 lithium battery with built-in smart BMS, 6,000+ deep cycles, and rapid charging for uninterrupted overnight home or office backup.",
+    description: "Long-life 48V 10kWh LiFePO4 lithium battery with built-in smart BMS, 6,000+ deep cycles, and rapid charging for uninterrupted overnight home or office backup. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["6,000+ deep discharge cycles", "Built-in BMS & fire protection", "Fast charge from NEPA or solar", "5-Year Manufacturer Warranty"],
   },
   {
@@ -84,7 +84,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Lekki",
     image: "/products/cworth-10kva-hybrid.jpg",
     images: ["/products/cworth-10kva-hybrid.jpg"],
-    description: "Heavy-duty 10kVA 48V hybrid inverter engineered to run multiple inverter ACs, deep freezers, pumping machines, and full home loads simultaneously.",
+    description: "Heavy-duty 10kVA 48V hybrid inverter engineered to run multiple inverter ACs, deep freezers, pumping machines, and full home loads simultaneously. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Handles heavy residential & SME loads", "Built-in dual MPPT controller", "Smart LCD monitoring & WiFi ready", "Pay on delivery in Lagos"],
   },
   {
@@ -97,7 +97,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Grade A",
     image: "/products/jinko-750w-bifacial.jpg",
     images: ["/products/jinko-750w-bifacial.jpg"],
-    description: "High-efficiency Grade A 750W Jinko bifacial monocrystalline solar panel capturing sunlight on both sides for up to 25% extra daily harvest even in rainy weather.",
+    description: "High-efficiency Grade A 750W Jinko bifacial monocrystalline solar panel capturing sunlight on both sides for up to 25% extra daily harvest even in rainy weather. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Dual-sided bifacial power generation", "25-Year performance lifespan", "High heat & shade tolerance", "SONCAP certified original"],
   },
   {
@@ -109,7 +109,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Ikeja",
     image: "/products/talegent-12-5kva-hybrid.jpg",
     images: ["/products/talegent-12-5kva-hybrid.jpg"],
-    description: "High-capacity 12.5kVA 48V off-grid hybrid inverter delivering clean pure sine wave output for large duplexes, clinics, and commercial workspaces.",
+    description: "High-capacity 12.5kVA 48V off-grid hybrid inverter delivering clean pure sine wave output for large duplexes, clinics, and commercial workspaces. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Pure sine wave output", "Supports parallel expansion", "High PV input voltage range", "Fast switching UPS mode"],
   },
   {
@@ -121,7 +121,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Ojo",
     image: "/products/lutian-3000w-station.jpg",
     images: ["/products/lutian-3000w-station.jpg"],
-    description: "Plug-and-play 3000W portable lithium solar generator requiring zero electrical rewiring—ideal for apartments, remote workers, and small shops.",
+    description: "Plug-and-play 3000W portable lithium solar generator requiring zero electrical rewiring—ideal for apartments, remote workers, and small shops. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Zero installation required", "Silent & fume-free indoor use", "Charges via wall socket or solar", "Powers TV, laptops, fridge & fans"],
   },
   {
@@ -133,7 +133,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Oshodi",
     image: "/products/must-3kw-solar-gen.jpg",
     images: ["/products/must-3kw-solar-gen.jpg"],
-    description: "Compact 3kW inverter paired with an integrated 3kWh lithium battery pack built for small businesses, salons, and 2-bedroom apartments.",
+    description: "Compact 3kW inverter paired with an integrated 3kWh lithium battery pack built for small businesses, salons, and 2-bedroom apartments. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["All-in-one wheeled cabinet", "Built-in MPPT solar charger", "Clean pure sine wave output", "12-Month Warranty"],
   },
   {
@@ -146,7 +146,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Popular",
     image: "/products/haisic-8kwh-aio.jpg",
     images: ["/products/haisic-8kwh-aio.jpg"],
-    description: "Sleek 24V 8kWh lithium storage unit with an inbuilt 4.2kVA hybrid inverter. Easily charges with 6 solar panels to run an inverter AC, freezer, TV, and lights.",
+    description: "Sleek 24V 8kWh lithium storage unit with an inbuilt 4.2kVA hybrid inverter. Easily charges with 6 solar panels to run an inverter AC, freezer, TV, and lights. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Space-saving wall/floor design", "8kWh LiFePO4 storage included", "Powers 1.5HP inverter AC & freezer", "Fast Lagos installation available"],
   },
   {
@@ -159,7 +159,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Premium",
     image: "/products/ecoflow-delta-3-ultra.jpg",
     images: ["/products/ecoflow-delta-3-ultra.jpg"],
-    description: "Flagship EcoFlow DELTA 3 Ultra delivering 3,600W AC output and 3,072Wh LFP capacity with ultra-fast AC + solar dual charging and smartphone app control.",
+    description: "Flagship EcoFlow DELTA 3 Ultra delivering 3,600W AC output and 3,072Wh LFP capacity with ultra-fast AC + solar dual charging and smartphone app control. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["0–80% fast charge in under 1 hour", "3600W heavy appliance output", "Whisper-quiet operation (<30dB)", "5-Year Official Warranty"],
   },
   {
@@ -172,7 +172,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Full Home",
     image: "/products/11kva-15kwh-complete.jpg",
     images: ["/products/11kva-15kwh-complete.jpg"],
-    description: "Complete turnkey luxury home package: 2x 5.5kW smart hybrid inverters, 2x 7.5kWh 48V lithium batteries (15kWh total), and 12 high-efficiency solar panels.",
+    description: "Complete turnkey luxury home package: 2x 5.5kW smart hybrid inverters, 2x 7.5kWh 48V lithium batteries (15kWh total), and 12 high-efficiency solar panels. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Powers 3 Inverter ACs + Freezers", "Complete installation kits included", "Zero fuel cost 24/7 autonomy", "5-Year Battery Warranty"],
   },
   {
@@ -185,7 +185,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Best Seller",
     image: "/products/felicity-10kva-10kwh-kit.jpg",
     images: ["/products/felicity-10kva-10kwh-kit.jpg"],
-    description: "Turnkey 10kVA Felicity hybrid inverter paired with a 10kWh lithium battery and solar array—complete with professional installation and payment on delivery in Lagos.",
+    description: "Turnkey 10kVA Felicity hybrid inverter paired with a 10kWh lithium battery and solar array—complete with professional installation and payment on delivery in Lagos. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Powers 2 ACs, 2 Freezers, Washing Machine & Pump", "Professional engineering installation", "Pay on delivery within Lagos", "Full warranty coverage"],
   },
   {
@@ -197,7 +197,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Ajah",
     image: "/products/deye-12kva-hybrid.jpg",
     images: ["/products/deye-12kva-hybrid.jpg"],
-    description: "World-renowned Deye 12kVA IP65 waterproof hybrid inverter with smart color touchscreen, generator auto-start port, and remote WiFi monitoring.",
+    description: "World-renowned Deye 12kVA IP65 waterproof hybrid inverter with smart color touchscreen, generator auto-start port, and remote WiFi monitoring. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["IP65 outdoor-rated chassis", "Smart load & generator port", "Seamless 4ms UPS switchover", "5-Year Global Warranty"],
   },
   {
@@ -210,7 +210,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "Industrial",
     image: "/products/deye-50kw-industrial.jpg",
     images: ["/products/deye-50kw-industrial.jpg"],
-    description: "Commercial 3-phase high-voltage hybrid solar inverter (SUN-50K-SG01HP3-EU-BM4) engineered for factories, hotels, estates, and hospitals.",
+    description: "Commercial 3-phase high-voltage hybrid solar inverter (SUN-50K-SG01HP3-EU-BM4) engineered for factories, hotels, estates, and hospitals. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["50kW 3-phase continuous output", "High-voltage lithium stack compatible", "100% unbalanced output per phase", "Parallel up to 10 units"],
   },
   {
@@ -222,7 +222,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Ojo",
     image: "/products/cworth-15kwh-lithium.jpg",
     images: ["/products/cworth-15kwh-lithium.jpg"],
-    description: "Massive 15kWh 51.2V LiFePO4 battery bank engineered for heavy overnight air-conditioning and whole-house backup without generator noise.",
+    description: "Massive 15kWh 51.2V LiFePO4 battery bank engineered for heavy overnight air-conditioning and whole-house backup without generator noise. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["15kWh high-density storage", "Compatible with Deye, Felicity, Growatt", "6,000+ life cycles", "Wall or floor stand mount"],
   },
   {
@@ -234,7 +234,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Ojo",
     image: "/products/sako-30kwh-lithium.jpg",
     images: ["/products/sako-30kwh-lithium.jpg"],
-    description: "High-capacity 30kWh LiFePO4 commercial battery bank rated for 6,000 cycles and parallelable up to 15 units (450kWh) for estates and plazas.",
+    description: "High-capacity 30kWh LiFePO4 commercial battery bank rated for 6,000 cycles and parallelable up to 15 units (450kWh) for estates and plazas. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["30kWh single-unit capacity", "Parallel expandable to 450kWh", "Built-in intelligent BMS", "5-Year Warranty"],
   },
   {
@@ -247,7 +247,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     badge: "4-AC Ready",
     image: "/products/30kwh-12kva-complete.jpg",
     images: ["/products/30kwh-12kva-complete.jpg"],
-    description: "Heavy-duty residential & office solar power plant with 30kWh lithium storage, 12kVA hybrid inverter, and 15 units of 600W mono panels.",
+    description: "Heavy-duty residential & office solar power plant with 30kWh lithium storage, 12kVA hybrid inverter, and 15 units of 600W mono panels. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Comfortably runs 4 Inverter ACs + Freezers", "9kWp solar array for fast daytime recharge", "5-Year System Warranty", "Nationwide installation"],
   },
   {
@@ -259,7 +259,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Lekki",
     image: "/products/jinko-650w-bifacial.jpg",
     images: ["/products/jinko-650w-bifacial.jpg"],
-    description: "Original 144-cell Jinko 650W N-type bifacial monocrystalline panel delivering high voltage efficiency for residential and commercial rooftops.",
+    description: "Original 144-cell Jinko 650W N-type bifacial monocrystalline panel delivering high voltage efficiency for residential and commercial rooftops. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["High 22.8% module efficiency", "Anti-PID & low-light performance", "25-Year output warranty", "Bulk discounts available"],
   },
   {
@@ -271,7 +271,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Ikeja",
     image: "/products/growatt-6kw-spf6000es.jpg",
     images: ["/products/growatt-6kw-spf6000es.jpg"],
-    description: "Growatt SPF 6000 ES Plus featuring 8000W max PV array support, dual MPPT trackers, and 2x peak surge capability for reliable home backup.",
+    description: "Growatt SPF 6000 ES Plus featuring 8000W max PV array support, dual MPPT trackers, and 2x peak surge capability for reliable home backup. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["8000W Max PV input", "2x surge power rating", "WiFi dongle monitoring support", "Battery-less operation mode"],
   },
   {
@@ -283,7 +283,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos / Abuja",
     image: "/products/wakatek-300w-flood.jpg",
     images: ["/products/wakatek-300w-flood.jpg"],
-    description: "IP65 waterproof 300W LED solar security floodlight with separate high-yield panel and remote control for compounds, estates, and warehouses.",
+    description: "IP65 waterproof 300W LED solar security floodlight with separate high-yield panel and remote control for compounds, estates, and warehouses. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Dusk-to-dawn automatic sensor", "IP65 rain & dust proof", "Zero NEPA wiring required", "Remote timer & dimming"],
   },
   {
@@ -295,7 +295,7 @@ export const SOLAR_PRODUCTS: SolarProduct[] = [
     location: "Lagos, Oshodi",
     image: "/products/must-100a-mppt.jpg",
     images: ["/products/must-100a-mppt.jpg"],
-    description: "PC1800F flagship 100A high-voltage MPPT charge controller compatible with 12V/24V/36V/48V lithium and tubular battery banks.",
+    description: "PC1800F flagship 100A high-voltage MPPT charge controller compatible with 12V/24V/36V/48V lithium and tubular battery banks. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["98% MPPT tracking efficiency", "Auto 12V/24V/48V detection", "Multi-stage battery protection", "Clear backlit LCD display"],
   },
 ];
@@ -313,7 +313,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "-5% Promo",
     image: "/products/perkins-1000kva-sp.jpg",
     images: ["/products/perkins-1000kva-sp.jpg"],
-    description: "Industrial-grade UK Perkins 1000kVA soundproof diesel generating set with genuine Stamford 100% copper alternator and DeepSea digital controller.",
+    description: "Industrial-grade UK Perkins 1000kVA soundproof diesel generating set with genuine Stamford 100% copper alternator and DeepSea digital controller. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["100% pure copper Stamford alternator", "42-point load-bank tested in Lagos", "Acoustic weatherproof canopy", "2-Year Industrial Warranty"],
   },
   {
@@ -327,7 +327,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "Industrial",
     image: "/products/perkins-500kva-sp.jpg",
     images: ["/products/perkins-500kva-sp.jpg"],
-    description: "High-capacity 500kVA Perkins soundproof generator engineered for manufacturing plants, high-rise estates, hospitals, and commercial plazas.",
+    description: "High-capacity 500kVA Perkins soundproof generator engineered for manufacturing plants, high-rise estates, hospitals, and commercial plazas. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Low diesel consumption per kWh", "Reinforced silent steel canopy", "ATS auto-changeover ready", "Nationwide crane delivery"],
   },
   {
@@ -341,7 +341,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "UK Spec",
     image: "/products/perkins-400kva-england.jpg",
     images: ["/products/perkins-400kva-england.jpg"],
-    description: "6-cylinder UK-spec Perkins 400kVA soundproof generator built for 24-hour continuous prime operation with minimal noise and vibration.",
+    description: "6-cylinder UK-spec Perkins 400kVA soundproof generator built for 24-hour continuous prime operation with minimal noise and vibration. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Original UK Perkins 6-cylinder engine", "100% pure copper winding", "Automatic voltage regulation (AVR)", "Spare parts & servicing nationwide"],
   },
   {
@@ -355,7 +355,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Lekki",
     image: "/products/perkins-350kva-sp.jpg",
     images: ["/products/perkins-350kva-sp.jpg"],
-    description: "Dependable 350kVA soundproof Perkins diesel generator delivering stable 3-phase industrial power for hotels, factories, and fuel stations.",
+    description: "Dependable 350kVA soundproof Perkins diesel generator delivering stable 3-phase industrial power for hotels, factories, and fuel stations. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Heavy-duty steel acoustic enclosure", "Digital DeepSea control panel", "Low emission & optimized fuel burn", "Free commissioning in Lagos"],
   },
   {
@@ -368,7 +368,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Abuja, Wuse",
     image: "/products/perkins-300kva-sp.jpg",
     images: ["/products/perkins-300kva-sp.jpg"],
-    description: "300kVA Perkins soundproof generator with 4-year warranty support, engineered for commercial estates, hotels, and corporate headquarters.",
+    description: "300kVA Perkins soundproof generator with 4-year warranty support, engineered for commercial estates, hotels, and corporate headquarters. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["4-Year Warranty support", "Nationwide delivery & installation", "Stamford brushless alternator", "Integrated base fuel tank"],
   },
   {
@@ -382,7 +382,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "Best Seller",
     image: "/products/perkins-250kva-sp.jpg",
     images: ["/products/perkins-250kva-sp.jpg"],
-    description: "200kW prime power 250kVA Perkins diesel generator engineered to handle heavy industrial machinery, elevators, and central AC chillers.",
+    description: "200kW prime power 250kVA Perkins diesel generator engineered to handle heavy industrial machinery, elevators, and central AC chillers. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["200kW continuous prime output", "Safe for elevators & sensitive servers", "High-efficiency radiator cooling", "Immediate yard inspection"],
   },
   {
@@ -395,7 +395,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Ajah",
     image: "/products/fg-wilson-250kva-used.jpg",
     images: ["/products/fg-wilson-250kva-used.jpg"],
-    description: "Clean UK-imported FG Wilson 250kVA soundproof powerhouse—load-tested and verified ready for immediate commercial deployment.",
+    description: "Clean UK-imported FG Wilson 250kVA soundproof powerhouse—load-tested and verified ready for immediate commercial deployment. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Genuine UK FG Wilson build", "Tested under full load before release", "Huge savings vs brand new", "Parts readily available in Lagos"],
   },
   {
@@ -408,7 +408,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Ogudu",
     image: "/products/perkins-200kva-sp.jpg",
     images: ["/products/perkins-200kva-sp.jpg"],
-    description: "Robust 6-cylinder 200kVA Perkins soundproof generator paired with a Stamford alternator for hotels, cold rooms, and residential estates.",
+    description: "Robust 6-cylinder 200kVA Perkins soundproof generator paired with a Stamford alternator for hotels, cold rooms, and residential estates. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["6-cylinder Perkins diesel engine", "100% copper Stamford alternator", "Super silent acoustic lining", "2-Year Warranty"],
   },
   {
@@ -422,7 +422,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "Most Popular",
     image: "/products/perkins-150kva-sp.jpg",
     images: ["/products/perkins-150kva-sp.jpg"],
-    description: "6-cylinder 150kVA Perkins soundproof generator delivering smooth, fuel-efficient 3-phase power for supermarkets, clinics, and estates.",
+    description: "6-cylinder 150kVA Perkins soundproof generator delivering smooth, fuel-efficient 3-phase power for supermarkets, clinics, and estates. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Best-selling mid-tier industrial size", "100% pure copper coil", "Low fuel consumption & quiet run", "Pay on delivery in Lagos"],
   },
   {
@@ -436,7 +436,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "Hot Deal",
     image: "/products/perkins-100kva-new.jpg",
     images: ["/products/perkins-100kva-new.jpg"],
-    description: "4-cylinder Perkins 100kVA prime power diesel generator with soundproof enclosure, built for offices, schools, lounges, and medium factories.",
+    description: "4-cylinder Perkins 100kVA prime power diesel generator with soundproof enclosure, built for offices, schools, lounges, and medium factories. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["4-cylinder rugged Perkins engine", "Compact footprint, silent canopy", "Digital auto-start protection", "Free Lagos delivery"],
   },
   {
@@ -451,7 +451,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "-15% Sale",
     image: "/products/perkins-100kva-used.jpg",
     images: ["/products/perkins-100kva-used.jpg"],
-    description: "Neatly used UK Perkins 100kVA soundproof diesel generator—serviced, load-tested, and ready for immediate physical inspection in Ikeja.",
+    description: "Neatly used UK Perkins 100kVA soundproof diesel generator—serviced, load-tested, and ready for immediate physical inspection in Ikeja. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["15% Holiday Discount", "Verified low operating hours", "Live load test on inspection", "3-Month Performance Guarantee"],
   },
   {
@@ -464,7 +464,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Apapa",
     image: "/products/perkins-60kva-sp.jpg",
     images: ["/products/perkins-60kva-sp.jpg"],
-    description: "Commercial 60kVA Perkins soundproof generator with Stamford alternator, tailored for restaurants, clinics, churches, and luxury duplexes.",
+    description: "Commercial 60kVA Perkins soundproof generator with Stamford alternator, tailored for restaurants, clinics, churches, and luxury duplexes. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Ultra-low noise canopy", "2-Year Warranty", "Stamford pure copper alternator", "Low maintenance costs"],
   },
   {
@@ -477,7 +477,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Ajah",
     image: "/products/perkins-30kva-sp.jpg",
     images: ["/products/perkins-30kva-sp.jpg"],
-    description: "3-phase 30kVA Perkins soundproof generator with Stamford alternator and 100% copper coil—ideal for luxury homes, lounges, and offices.",
+    description: "3-phase 30kVA Perkins soundproof generator with Stamford alternator and 100% copper coil—ideal for luxury homes, lounges, and offices. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Whisper-quiet residential operation", "3-Phase heavy load support", "Low diesel burn rate", "2-Year Warranty"],
   },
   {
@@ -491,7 +491,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     badge: "Home Favorite",
     image: "/products/perkins-20kva-sp.jpg",
     images: ["/products/perkins-20kva-sp.jpg"],
-    description: "Compact 20kVA Perkins soundproof diesel generator with digital thumb-start panel, delivering reliable home & office backup with minimal fuel.",
+    description: "Compact 20kVA Perkins soundproof diesel generator with digital thumb-start panel, delivering reliable home & office backup with minimal fuel. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Compact yard footprint", "Digital thumb-start screen", "100% copper wire coil", "Nationwide delivery"],
   },
   {
@@ -504,7 +504,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Lekki",
     image: "/products/firman-15kva-copper.jpg",
     images: ["/products/firman-15kva-copper.jpg"],
-    description: "Original Sumec Firman industrial line 15kVA generator with 100% pure copper coil, electric start, and heavy-duty tubular steel frame.",
+    description: "Original Sumec Firman industrial line 15kVA generator with 100% pure copper coil, electric start, and heavy-duty tubular steel frame. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["100% pure copper coil", "Genuine Sumec Firman industrial line", "Easy key start & wheel kit", "1-Year Official Warranty"],
   },
   {
@@ -517,7 +517,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Ikorodu",
     image: "/products/cat-12-5kva-sp.jpg",
     images: ["/products/cat-12-5kva-sp.jpg"],
-    description: "Rugged 12.5kVA CAT soundproof diesel generator built for small offices, homes, and retail stores needing affordable silent diesel power.",
+    description: "Rugged 12.5kVA CAT soundproof diesel generator built for small offices, homes, and retail stores needing affordable silent diesel power. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Budget-friendly silent diesel", "100% copper alternator", "Key start + overload protection", "Ready for immediate dispatch"],
   },
   {
@@ -530,7 +530,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Ikeja",
     image: "/products/maxmech-15kva-3phase.jpg",
     images: ["/products/maxmech-15kva-3phase.jpg"],
-    description: "Heavy-duty 15kVA 3-phase petrol industrial generator with 100% copper coil and reinforced steel frame for workshops and sites.",
+    description: "Heavy-duty 15kVA 3-phase petrol industrial generator with 100% copper coil and reinforced steel frame for workshops and sites. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["True 3-phase industrial output", "100% pure copper coil", "Electric key start", "Affordable nationwide delivery"],
   },
   {
@@ -543,7 +543,7 @@ export const GENERATOR_PRODUCTS: GeneratorProduct[] = [
     location: "Lagos, Ojo",
     image: "/products/maxmech-welding-6-9kva.jpg",
     images: ["/products/maxmech-welding-6-9kva.jpg"],
-    description: "Multi-purpose 6.9kVA industrial start-and-weld generator delivering stable arc welding current and auxiliary AC site power.",
+    description: "Multi-purpose 6.9kVA industrial start-and-weld generator delivering stable arc welding current and auxiliary AC site power. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Dual welding + AC power output", "Heavy-duty copper winding", "Built for construction & fabrication", "Portable wheel frame"],
   },
 ];
@@ -561,7 +561,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 5000,
     titleDoc: "Federal Certificate of Occupancy (C of O)",
     image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=80",
-    description: "An iconic 7-bedroom fully detached waterfront sanctuary sitting on 5,000 sqm in Ikoyi with private jetty access, Olympic pool, private elevator, and panoramic lagoon views.",
+    description: "An iconic 7-bedroom fully detached waterfront sanctuary sitting on 5,000 sqm in Ikoyi with private jetty access, Olympic pool, private elevator, and panoramic lagoon views. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["5,000 sqm prime waterfront land", "Private jetty & helipad clearance", "Full home automation & private elevator", "Verified Federal C of O"],
   },
   {
@@ -576,7 +576,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 542,
     titleDoc: "Federal C of O & Governor's Consent",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
-    description: "Exquisitely finished contemporary detached residence in Banana Island featuring a private cinema, rooftop lounge, elevator, swimming pool, and 2-room BQ.",
+    description: "Exquisitely finished contemporary detached residence in Banana Island featuring a private cinema, rooftop lounge, elevator, swimming pool, and 2-room BQ. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Private elevator & home cinema", "Swimming pool & rooftop terrace", "24/7 Banana Island security & IPP power", "Escrow & diaspora closing support"],
   },
   {
@@ -591,7 +591,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 650,
     titleDoc: "FCDA Certificate of Occupancy (C of O)",
     image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
-    description: "Prestigious 8-bedroom detached diplomatic residence in the heart of Maitama with 2 guest chalets, 3-room BQ, landscaped grounds, and embassy-grade security.",
+    description: "Prestigious 8-bedroom detached diplomatic residence in the heart of Maitama with 2 guest chalets, 3-room BQ, landscaped grounds, and embassy-grade security. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Prime Maitama diplomatic crescent", "2 separate guest chalets + 3-room BQ", "FCDA C of O ready for verification", "Dedicated transformer & borehole"],
   },
   {
@@ -606,7 +606,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 567,
     titleDoc: "Federal Certificate of Occupancy",
     image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80",
-    description: "Glamorous 5-bedroom fully automated detached duplex featuring an internal elevator, swimming pool, rooftop lounge, fitted chef kitchen, and BQ.",
+    description: "Glamorous 5-bedroom fully automated detached duplex featuring an internal elevator, swimming pool, rooftop lounge, fitted chef kitchen, and BQ. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Full smart home voice & app control", "Private internal elevator", "Swimming pool & rooftop deck", "High rental yield (₦120M+/yr)"],
   },
   {
@@ -621,7 +621,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 1000,
     titleDoc: "FCDA C of O",
     image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80",
-    description: "Expansive 8-bedroom automated residence on 1,000 sqm in Wuse 2 with luxury marble finishes, cinema, gym, and ample parking for 10+ vehicles.",
+    description: "Expansive 8-bedroom automated residence on 1,000 sqm in Wuse 2 with luxury marble finishes, cinema, gym, and ample parking for 10+ vehicles. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["1,000 sqm central Wuse 2 land", "Complete home automation", "Private cinema & gym", "Immediate move-in ready"],
   },
   {
@@ -636,7 +636,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 1200,
     titleDoc: "FCDA C of O",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
-    description: "Contemporary smart 5-bedroom detached duplex in serene Asokoro featuring a swimming pool, elevator, guest chalet, and manicured compound.",
+    description: "Contemporary smart 5-bedroom detached duplex in serene Asokoro featuring a swimming pool, elevator, guest chalet, and manicured compound. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Elevator + swimming pool included", "Serene high-security Asokoro neighborhood", "FCDA C of O verified", "Flexible milestone payment plan"],
   },
   {
@@ -651,7 +651,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 532,
     titleDoc: "Governor's Consent & Building Approval",
     image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=80",
-    description: "Superlatively finished 5-bedroom luxury detached residence in Lekki Phase 1 with private cinema, elevator, swimming pool, and fitted Bosch kitchen.",
+    description: "Superlatively finished 5-bedroom luxury detached residence in Lekki Phase 1 with private cinema, elevator, swimming pool, and fitted Bosch kitchen. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Prime Lekki Phase 1 address", "Elevator, cinema & swimming pool", "High short-let & resale appreciation", "Governor's Consent verified"],
   },
   {
@@ -666,7 +666,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 178,
     titleDoc: "Eko Atlantic Registered Title",
     image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
-    description: "17th-floor ocean-view 3-bedroom residence in Eko Atlantic featuring 24/7 independent city power, water infrastructure, gym, pool, and concierge.",
+    description: "17th-floor ocean-view 3-bedroom residence in Eko Atlantic featuring 24/7 independent city power, water infrastructure, gym, pool, and concierge. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Direct Atlantic Ocean & City views", "24/7 independent power & water", "Strong USD rental yield", "World-class security"],
   },
   {
@@ -681,7 +681,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 450,
     titleDoc: "FCDA C of O",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
-    description: "Architectural 5-bedroom smart home in Guzape Main with panoramic Abuja hill views, fitted kitchen, spacious rooms, and serene tarred estate access.",
+    description: "Architectural 5-bedroom smart home in Guzape Main with panoramic Abuja hill views, fitted kitchen, spacious rooms, and serene tarred estate access. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Elevated Guzape hill views", "Smart lighting & security", "10 mins to Maitama & CBD", "FCDA C of O verified"],
   },
   {
@@ -696,7 +696,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 450,
     titleDoc: "Governor's Consent",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
-    description: "Move-in ready 4-bedroom detached home inside exclusive Pinnock Beach Estate with gated security, paved boulevards, and resort-style amenities.",
+    description: "Move-in ready 4-bedroom detached home inside exclusive Pinnock Beach Estate with gated security, paved boulevards, and resort-style amenities. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Gated top-tier Lekki estate", "Zero flooding & paved roads", "Fitted kitchen + BQ", "24/7 estate power"],
   },
   {
@@ -711,7 +711,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 1200,
     titleDoc: "FCDA C of O",
     image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
-    description: "Massive 5-bedroom detached home sitting on 1,200 sqm in Apo Resettlement, equipped with an internal elevator, swimming pool, and landscaped yard.",
+    description: "Massive 5-bedroom detached home sitting on 1,200 sqm in Apo Resettlement, equipped with an internal elevator, swimming pool, and landscaped yard. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Massive 1,200 sqm compound", "Internal elevator & pool", "Tarred roads & serene district", "Direct developer closing"],
   },
   {
@@ -726,7 +726,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 380,
     titleDoc: "Lagos State C of O",
     image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
-    description: "Spacious newly built 4-bedroom luxury apartment with BQ in a quiet, tree-lined crescent inside Ikeja GRA—10 minutes from Murtala Muhammed Airport.",
+    description: "Spacious newly built 4-bedroom luxury apartment with BQ in a quiet, tree-lined crescent inside Ikeja GRA—10 minutes from Murtala Muhammed Airport. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["10 mins to International Airport", "High corporate tenant demand", "Swimming pool & 24/7 security", "Lagos State C of O"],
   },
   {
@@ -741,7 +741,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 500,
     titleDoc: "Governor's Consent & Building Approval",
     image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80",
-    description: "Three-floor 5-bedroom fully detached smart mansion in Megamond Estate featuring cinema, home office, automated gate, Alexa integration, and pool.",
+    description: "Three-floor 5-bedroom fully detached smart mansion in Megamond Estate featuring cinema, home office, automated gate, Alexa integration, and pool. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["3-floor architectural layout", "Cinema, pool & home office", "Call-to-access gated estate", "Governor's Consent verified"],
   },
   {
@@ -756,7 +756,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 280,
     titleDoc: "Governor's Consent",
     image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80",
-    description: "Elevated 3-bedroom luxury penthouse in Ikate featuring elevator access, swimming pool, fully equipped gym, and high-yield short-let potential.",
+    description: "Elevated 3-bedroom luxury penthouse in Ikate featuring elevator access, swimming pool, fully equipped gym, and high-yield short-let potential. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["₦25M–₦35M/yr short-let potential", "Elevator, gym & swimming pool", "Minutes to Victoria Island", "Instant allocation"],
   },
   {
@@ -771,7 +771,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 500,
     titleDoc: "Certificate of Occupancy (C of O)",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
-    description: "Exquisite 5-bedroom detached smart duplex in Enugu's premier gated Centenary City estate with underground wiring, fitted kitchen, and spacious compound.",
+    description: "Exquisite 5-bedroom detached smart duplex in Enugu's premier gated Centenary City estate with underground wiring, fitted kitchen, and spacious compound. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Premier Enugu gated estate", "Underground electrical cabling", "95% steady estate power", "Diaspora video tour available"],
   },
   {
@@ -786,7 +786,7 @@ export const REAL_ESTATE_LISTINGS: RealEstateListing[] = [
     sqm: 250,
     titleDoc: "Governor's Consent",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
-    description: "Crafted 3-bedroom terrace duplex with BQ inside Landgate Homes, Sangotedo—featuring modern POP finishes, fitted kitchen, and 24-hour estate security.",
+    description: "Crafted 3-bedroom terrace duplex with BQ inside Landgate Homes, Sangotedo—featuring modern POP finishes, fitted kitchen, and 24-hour estate security. Built specifically for Nigerian homes, offices, and businesses that need steady, worry-free performance every single day. Before dispatch, our technical team inspects and verifies every detail so you receive genuine factory quality with zero surprises. Whether you are upgrading your current setup or buying for a new property, you get clear Naira pricing, fast nationwide delivery across Lagos, Abuja, Port Harcourt, and other states, plus responsive after-sales support.",
     benefits: ["Flexible 3–6 month payment plan", "Gated family-friendly estate", "High appreciation along Lekki-Epe", "Governor's Consent ready"],
   },
 ];
